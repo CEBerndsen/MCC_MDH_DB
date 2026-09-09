@@ -1,0 +1,1089 @@
+MODEL 1
+REMARK VINA RESULT:    -8.166      0.000      0.000
+REMARK INTER + INTRA:         -18.462
+REMARK INTER:                 -15.088
+REMARK INTRA:                  -3.374
+REMARK UNBOUND:                -3.374
+REMARK  18 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_4  and  C7_10 
+REMARK    2  A    between atoms: C5_6  and  C6_7 
+REMARK       I    between atoms: C6_7  and  N2_9 
+REMARK    3  A    between atoms: C8_11  and  O14_44 
+REMARK    4  A    between atoms: C9_12  and  O13_43 
+REMARK    5  A    between atoms: C10_13  and  C11_15 
+REMARK    6  A    between atoms: C11_15  and  O3_16 
+REMARK    7  A    between atoms: O3_16  and  P1_17 
+REMARK    8  A    between atoms: P1_17  and  O5_19 
+REMARK    9  A    between atoms: P1_17  and  O6_20 
+REMARK   10  A    between atoms: O6_20  and  P2_21 
+REMARK   11  A    between atoms: P2_21  and  O8_23 
+REMARK   12  A    between atoms: P2_21  and  O9_24 
+REMARK   13  A    between atoms: O9_24  and  C12_25 
+REMARK   14  A    between atoms: C12_25  and  C13_26 
+REMARK   15  A    between atoms: C14_27  and  O12_42 
+REMARK   16  A    between atoms: C15_28  and  O11_41 
+REMARK   17  A    between atoms: C16_29  and  N3_31 
+REMARK   18  A    between atoms: C19_35  and  N7_40 
+ROOT
+HETATM    1  O6  UNL     1       9.280  -0.775 -10.052  1.00  0.00    -0.195 OA
+ENDROOT
+BRANCH   1   2
+HETATM    2  P1  UNL     1      10.374   0.337 -10.733  1.00  0.00     0.401 P 
+HETATM    3  O4  UNL     1      10.491   0.074 -12.220  1.00  0.00    -0.631 OA
+BRANCH   2   4
+HETATM    4  O3  UNL     1      11.887   0.085  -9.987  1.00  0.00    -0.294 OA
+BRANCH   4   5
+HETATM    5  C11 UNL     1      12.697  -0.683 -10.847  1.00  0.00     0.215 C 
+BRANCH   5   6
+HETATM    6  C10 UNL     1      12.426  -2.171 -10.600  1.00  0.00     0.180 C 
+HETATM    7  C9  UNL     1      12.505  -2.531  -9.115  1.00  0.00     0.182 C 
+HETATM    8  C8  UNL     1      12.926  -3.982  -9.147  1.00  0.00     0.198 C 
+HETATM    9  C7  UNL     1      13.646  -4.102 -10.500  1.00  0.00     0.259 C 
+HETATM   10  O2  UNL     1      13.379  -2.952 -11.286  1.00  0.00    -0.353 OA
+BRANCH   7  11
+HETATM   11  O13 UNL     1      11.306  -2.309  -8.408  1.00  0.00    -0.390 OA
+HETATM   12  H28 UNL     1      11.445  -1.568  -7.764  1.00  0.00     0.210 HD
+ENDBRANCH   7  11
+BRANCH   8  13
+HETATM   13  O14 UNL     1      11.830  -4.866  -9.065  1.00  0.00    -0.388 OA
+HETATM   14  H29 UNL     1      11.101  -4.413  -8.564  1.00  0.00     0.210 HD
+ENDBRANCH   8  13
+BRANCH   9  15
+HETATM   15  N1  UNL     1      15.094  -4.255 -10.299  1.00  0.00    -0.337 N 
+HETATM   16  C3  UNL     1      16.002  -4.177 -11.412  1.00  0.00     0.089 C 
+HETATM   17  C2  UNL     1      17.315  -4.282 -11.226  1.00  0.00    -0.005 C 
+HETATM   18  C1  UNL     1      17.910  -4.541  -9.870  1.00  0.00     0.074 C 
+HETATM   19  C5  UNL     1      16.932  -4.393  -8.720  1.00  0.00     0.028 C 
+HETATM   20  C4  UNL     1      15.612  -4.293  -8.958  1.00  0.00     0.106 C 
+BRANCH  19  21
+HETATM   21  C6  UNL     1      17.440  -4.395  -7.321  1.00  0.00     0.247 C 
+HETATM   22  O1  UNL     1      18.618  -4.768  -7.079  1.00  0.00    -0.268 OA
+HETATM   23  N2  UNL     1      16.609  -3.990  -6.229  1.00  0.00    -0.366 N 
+HETATM   24  H6  UNL     1      15.643  -3.624  -6.372  1.00  0.00     0.159 HD
+HETATM   25  H7  UNL     1      16.979  -4.028  -5.253  1.00  0.00     0.159 HD
+ENDBRANCH  19  21
+ENDBRANCH   9  15
+ENDBRANCH   5   6
+ENDBRANCH   4   5
+ENDBRANCH   2   4
+BRANCH   2  26
+HETATM   26  O5  UNL     1       9.865   1.933 -10.459  1.00  0.00    -0.307 OA
+HETATM   27  H14 UNL     1      10.516   2.308  -9.813  1.00  0.00     0.222 HD
+ENDBRANCH   2  26
+ENDBRANCH   1   2
+BRANCH   1  28
+HETATM   28  P2  UNL     1       7.833  -0.708 -10.944  1.00  0.00     0.401 P 
+HETATM   29  O7  UNL     1       6.655  -0.661  -9.996  1.00  0.00    -0.631 OA
+BRANCH  28  30
+HETATM   30  O8  UNL     1       7.798   0.658 -11.949  1.00  0.00    -0.307 OA
+HETATM   31  H15 UNL     1       8.728   0.994 -11.953  1.00  0.00     0.222 HD
+ENDBRANCH  28  30
+BRANCH  28  32
+HETATM   32  O9  UNL     1       7.710  -2.129 -11.877  1.00  0.00    -0.294 OA
+BRANCH  32  33
+HETATM   33  C12 UNL     1       6.635  -2.897 -11.388  1.00  0.00     0.215 C 
+BRANCH  33  34
+HETATM   34  C13 UNL     1       7.151  -3.843 -10.299  1.00  0.00     0.180 C 
+HETATM   35  C14 UNL     1       8.409  -4.582 -10.731  1.00  0.00     0.182 C 
+HETATM   36  C15 UNL     1       8.337  -5.854  -9.908  1.00  0.00     0.198 C 
+HETATM   37  C16 UNL     1       6.848  -5.958  -9.537  1.00  0.00     0.262 C 
+HETATM   38  O10 UNL     1       6.170  -4.805  -9.989  1.00  0.00    -0.353 OA
+BRANCH  35  39
+HETATM   39  O12 UNL     1       9.558  -3.823 -10.456  1.00  0.00    -0.390 OA
+HETATM   40  H27 UNL     1      10.315  -4.293 -10.896  1.00  0.00     0.210 HD
+ENDBRANCH  35  39
+BRANCH  36  41
+HETATM   41  O11 UNL     1       9.150  -5.799  -8.758  1.00  0.00    -0.388 OA
+HETATM   42  H26 UNL     1       9.989  -6.298  -8.949  1.00  0.00     0.210 HD
+ENDBRANCH  36  41
+BRANCH  37  43
+HETATM   43  N3  UNL     1       6.244  -7.147 -10.138  1.00  0.00    -0.294 N 
+HETATM   44  C17 UNL     1       4.828  -7.412 -10.230  1.00  0.00     0.214 A 
+HETATM   45  N4  UNL     1       4.509  -8.672 -10.372  1.00  0.00    -0.236 NA
+HETATM   46  C18 UNL     1       5.744  -9.374 -10.374  1.00  0.00     0.149 A 
+HETATM   47  C19 UNL     1       5.986 -10.684 -10.330  1.00  0.00     0.155 A 
+HETATM   48  C21 UNL     1       6.801  -8.445 -10.216  1.00  0.00     0.167 A 
+HETATM   49  N5  UNL     1       7.361 -11.100 -10.162  1.00  0.00    -0.222 NA
+HETATM   50  C20 UNL     1       8.324 -10.221 -10.009  1.00  0.00     0.237 A 
+HETATM   51  N6  UNL     1       8.031  -8.803 -10.002  1.00  0.00    -0.222 NA
+BRANCH  47  52
+HETATM   52  N7  UNL     1       4.937 -11.649 -10.407  1.00  0.00    -0.382 N 
+HETATM   53  H24 UNL     1       4.142 -11.614  -9.731  1.00  0.00     0.157 HD
+HETATM   54  H25 UNL     1       4.957 -12.412 -11.120  1.00  0.00     0.157 HD
+ENDBRANCH  47  52
+ENDBRANCH  37  43
+ENDBRANCH  33  34
+ENDBRANCH  32  33
+ENDBRANCH  28  32
+ENDBRANCH   1  28
+TORSDOF 18
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -8.134      2.834      4.607
+REMARK INTER + INTRA:         -18.404
+REMARK INTER:                 -14.965
+REMARK INTRA:                  -3.439
+REMARK UNBOUND:                -3.374
+REMARK  18 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_4  and  C7_10 
+REMARK    2  A    between atoms: C5_6  and  C6_7 
+REMARK       I    between atoms: C6_7  and  N2_9 
+REMARK    3  A    between atoms: C8_11  and  O14_44 
+REMARK    4  A    between atoms: C9_12  and  O13_43 
+REMARK    5  A    between atoms: C10_13  and  C11_15 
+REMARK    6  A    between atoms: C11_15  and  O3_16 
+REMARK    7  A    between atoms: O3_16  and  P1_17 
+REMARK    8  A    between atoms: P1_17  and  O5_19 
+REMARK    9  A    between atoms: P1_17  and  O6_20 
+REMARK   10  A    between atoms: O6_20  and  P2_21 
+REMARK   11  A    between atoms: P2_21  and  O8_23 
+REMARK   12  A    between atoms: P2_21  and  O9_24 
+REMARK   13  A    between atoms: O9_24  and  C12_25 
+REMARK   14  A    between atoms: C12_25  and  C13_26 
+REMARK   15  A    between atoms: C14_27  and  O12_42 
+REMARK   16  A    between atoms: C15_28  and  O11_41 
+REMARK   17  A    between atoms: C16_29  and  N3_31 
+REMARK   18  A    between atoms: C19_35  and  N7_40 
+ROOT
+HETATM    1  O6  UNL     1      10.619  -3.236  -9.709  1.00  0.00    -0.195 OA
+ENDROOT
+BRANCH   1   2
+HETATM    2  P1  UNL     1      11.596  -1.843  -9.659  1.00  0.00     0.401 P 
+HETATM    3  O4  UNL     1      10.852  -0.737  -8.941  1.00  0.00    -0.631 OA
+BRANCH   2   4
+HETATM    4  O3  UNL     1      11.900  -1.376 -11.272  1.00  0.00    -0.294 OA
+BRANCH   4   5
+HETATM    5  C11 UNL     1      13.279  -1.126 -11.422  1.00  0.00     0.215 C 
+BRANCH   5   6
+HETATM    6  C10 UNL     1      13.834  -2.019 -12.537  1.00  0.00     0.180 C 
+HETATM    7  C9  UNL     1      13.319  -3.456 -12.432  1.00  0.00     0.182 C 
+HETATM    8  C8  UNL     1      14.436  -4.256 -13.063  1.00  0.00     0.198 C 
+HETATM    9  C7  UNL     1      15.663  -3.352 -12.859  1.00  0.00     0.259 C 
+HETATM   10  O2  UNL     1      15.242  -2.058 -12.463  1.00  0.00    -0.353 OA
+BRANCH   7  11
+HETATM   11  O13 UNL     1      12.067  -3.660 -13.046  1.00  0.00    -0.390 OA
+HETATM   12  H28 UNL     1      11.732  -4.561 -12.800  1.00  0.00     0.210 HD
+ENDBRANCH   7  11
+BRANCH   8  13
+HETATM   13  O14 UNL     1      14.209  -4.519 -14.429  1.00  0.00    -0.388 OA
+HETATM   14  H29 UNL     1      13.882  -5.454 -14.517  1.00  0.00     0.210 HD
+ENDBRANCH   8  13
+BRANCH   9  15
+HETATM   15  N1  UNL     1      16.562  -3.926 -11.847  1.00  0.00    -0.337 N 
+HETATM   16  C3  UNL     1      17.945  -4.176 -12.150  1.00  0.00     0.089 C 
+HETATM   17  C2  UNL     1      18.766  -4.664 -11.224  1.00  0.00    -0.005 C 
+HETATM   18  C1  UNL     1      18.287  -5.030  -9.847  1.00  0.00     0.074 C 
+HETATM   19  C5  UNL     1      16.888  -4.543  -9.522  1.00  0.00     0.028 C 
+HETATM   20  C4  UNL     1      16.093  -4.059 -10.493  1.00  0.00     0.106 C 
+BRANCH  19  21
+HETATM   21  C6  UNL     1      16.385  -4.635  -8.125  1.00  0.00     0.247 C 
+HETATM   22  O1  UNL     1      17.060  -5.242  -7.251  1.00  0.00    -0.268 OA
+HETATM   23  N2  UNL     1      15.134  -4.054  -7.745  1.00  0.00    -0.366 N 
+HETATM   24  H6  UNL     1      14.556  -3.497  -8.411  1.00  0.00     0.159 HD
+HETATM   25  H7  UNL     1      14.790  -4.158  -6.765  1.00  0.00     0.159 HD
+ENDBRANCH  19  21
+ENDBRANCH   9  15
+ENDBRANCH   5   6
+ENDBRANCH   4   5
+ENDBRANCH   2   4
+BRANCH   2  26
+HETATM   26  O5  UNL     1      13.067  -2.164  -8.876  1.00  0.00    -0.307 OA
+HETATM   27  H14 UNL     1      13.203  -3.141  -8.965  1.00  0.00     0.222 HD
+ENDBRANCH   2  26
+ENDBRANCH   1   2
+BRANCH   1  28
+HETATM   28  P2  UNL     1      11.261  -4.373  -8.619  1.00  0.00     0.401 P 
+HETATM   29  O7  UNL     1      12.592  -4.873  -9.134  1.00  0.00    -0.631 OA
+BRANCH  28  30
+HETATM   30  O8  UNL     1      11.476  -3.691  -7.081  1.00  0.00    -0.307 OA
+HETATM   31  H15 UNL     1      10.591  -3.766  -6.645  1.00  0.00     0.222 HD
+ENDBRANCH  28  30
+BRANCH  28  32
+HETATM   32  O9  UNL     1      10.192  -5.698  -8.532  1.00  0.00    -0.294 OA
+BRANCH  32  33
+HETATM   33  C12 UNL     1       9.030  -5.294  -7.847  1.00  0.00     0.215 C 
+BRANCH  33  34
+HETATM   34  C13 UNL     1       7.833  -6.089  -8.379  1.00  0.00     0.180 C 
+HETATM   35  C14 UNL     1       8.097  -6.665  -9.762  1.00  0.00     0.182 C 
+HETATM   36  C15 UNL     1       6.700  -6.768 -10.343  1.00  0.00     0.198 C 
+HETATM   37  C16 UNL     1       5.885  -5.775  -9.497  1.00  0.00     0.262 C 
+HETATM   38  O10 UNL     1       6.699  -5.259  -8.466  1.00  0.00    -0.353 OA
+BRANCH  35  39
+HETATM   39  O12 UNL     1       8.742  -7.909  -9.675  1.00  0.00    -0.390 OA
+HETATM   40  H27 UNL     1       8.081  -8.588  -9.974  1.00  0.00     0.210 HD
+ENDBRANCH  35  39
+BRANCH  36  41
+HETATM   41  O11 UNL     1       6.174  -8.073 -10.252  1.00  0.00    -0.388 OA
+HETATM   42  H26 UNL     1       6.357  -8.415  -9.336  1.00  0.00     0.210 HD
+ENDBRANCH  36  41
+BRANCH  37  43
+HETATM   43  N3  UNL     1       5.387  -4.675 -10.323  1.00  0.00    -0.294 N 
+HETATM   44  C17 UNL     1       4.234  -4.733 -11.188  1.00  0.00     0.214 A 
+HETATM   45  N4  UNL     1       4.218  -3.847 -12.150  1.00  0.00    -0.236 NA
+HETATM   46  C18 UNL     1       5.421  -3.107 -11.999  1.00  0.00     0.149 A 
+HETATM   47  C19 UNL     1       5.977  -2.199 -12.800  1.00  0.00     0.155 A 
+HETATM   48  C21 UNL     1       6.142  -3.622 -10.893  1.00  0.00     0.167 A 
+HETATM   49  N5  UNL     1       7.308  -1.743 -12.465  1.00  0.00    -0.222 NA
+HETATM   50  C20 UNL     1       7.960  -2.241 -11.439  1.00  0.00     0.237 A 
+HETATM   51  N6  UNL     1       7.360  -3.269 -10.616  1.00  0.00    -0.222 NA
+BRANCH  47  52
+HETATM   52  N7  UNL     1       5.313  -1.715 -13.968  1.00  0.00    -0.382 N 
+HETATM   53  H24 UNL     1       4.766  -2.370 -14.569  1.00  0.00     0.157 HD
+HETATM   54  H25 UNL     1       5.380  -0.711 -14.249  1.00  0.00     0.157 HD
+ENDBRANCH  47  52
+ENDBRANCH  37  43
+ENDBRANCH  33  34
+ENDBRANCH  32  33
+ENDBRANCH  28  32
+ENDBRANCH   1  28
+TORSDOF 18
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -8.057      1.377      2.028
+REMARK INTER + INTRA:         -18.261
+REMARK INTER:                 -15.591
+REMARK INTRA:                  -2.670
+REMARK UNBOUND:                -3.374
+REMARK  18 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_4  and  C7_10 
+REMARK    2  A    between atoms: C5_6  and  C6_7 
+REMARK       I    between atoms: C6_7  and  N2_9 
+REMARK    3  A    between atoms: C8_11  and  O14_44 
+REMARK    4  A    between atoms: C9_12  and  O13_43 
+REMARK    5  A    between atoms: C10_13  and  C11_15 
+REMARK    6  A    between atoms: C11_15  and  O3_16 
+REMARK    7  A    between atoms: O3_16  and  P1_17 
+REMARK    8  A    between atoms: P1_17  and  O5_19 
+REMARK    9  A    between atoms: P1_17  and  O6_20 
+REMARK   10  A    between atoms: O6_20  and  P2_21 
+REMARK   11  A    between atoms: P2_21  and  O8_23 
+REMARK   12  A    between atoms: P2_21  and  O9_24 
+REMARK   13  A    between atoms: O9_24  and  C12_25 
+REMARK   14  A    between atoms: C12_25  and  C13_26 
+REMARK   15  A    between atoms: C14_27  and  O12_42 
+REMARK   16  A    between atoms: C15_28  and  O11_41 
+REMARK   17  A    between atoms: C16_29  and  N3_31 
+REMARK   18  A    between atoms: C19_35  and  N7_40 
+ROOT
+HETATM    1  O6  UNL     1      10.130  -0.012  -9.843  1.00  0.00    -0.195 OA
+ENDROOT
+BRANCH   1   2
+HETATM    2  P1  UNL     1      11.637  -0.391  -9.147  1.00  0.00     0.401 P 
+HETATM    3  O4  UNL     1      12.052   0.728  -8.216  1.00  0.00    -0.631 OA
+BRANCH   2   4
+HETATM    4  O3  UNL     1      12.766  -0.526 -10.419  1.00  0.00    -0.294 OA
+BRANCH   4   5
+HETATM    5  C11 UNL     1      13.790  -1.412 -10.027  1.00  0.00     0.215 C 
+BRANCH   5   6
+HETATM    6  C10 UNL     1      13.807  -2.615 -10.975  1.00  0.00     0.180 C 
+HETATM    7  C9  UNL     1      13.620  -3.937 -10.228  1.00  0.00     0.182 C 
+HETATM    8  C8  UNL     1      14.349  -4.924 -11.111  1.00  0.00     0.198 C 
+HETATM    9  C7  UNL     1      15.370  -4.039 -11.845  1.00  0.00     0.259 C 
+HETATM   10  O2  UNL     1      15.042  -2.673 -11.653  1.00  0.00    -0.353 OA
+BRANCH   7  11
+HETATM   11  O13 UNL     1      12.271  -4.278 -10.000  1.00  0.00    -0.390 OA
+HETATM   12  H28 UNL     1      11.698  -3.748 -10.611  1.00  0.00     0.210 HD
+ENDBRANCH   7  11
+BRANCH   8  13
+HETATM   13  O14 UNL     1      13.489  -5.580 -12.016  1.00  0.00    -0.388 OA
+HETATM   14  H29 UNL     1      13.946  -6.398 -12.344  1.00  0.00     0.210 HD
+ENDBRANCH   8  13
+BRANCH   9  15
+HETATM   15  N1  UNL     1      16.729  -4.309 -11.355  1.00  0.00    -0.337 N 
+HETATM   16  C3  UNL     1      17.864  -4.173 -12.226  1.00  0.00     0.089 C 
+HETATM   17  C2  UNL     1      19.098  -4.385 -11.775  1.00  0.00    -0.005 C 
+HETATM   18  C1  UNL     1      19.364  -4.828 -10.362  1.00  0.00     0.074 C 
+HETATM   19  C5  UNL     1      18.161  -4.739  -9.442  1.00  0.00     0.028 C 
+HETATM   20  C4  UNL     1      16.933  -4.526  -9.947  1.00  0.00     0.106 C 
+BRANCH  19  21
+HETATM   21  C6  UNL     1      18.343  -4.925  -7.977  1.00  0.00     0.247 C 
+HETATM   22  O1  UNL     1      17.369  -5.279  -7.261  1.00  0.00    -0.268 OA
+HETATM   23  N2  UNL     1      19.610  -4.700  -7.352  1.00  0.00    -0.366 N 
+HETATM   24  H6  UNL     1      20.464  -4.454  -7.898  1.00  0.00     0.159 HD
+HETATM   25  H7  UNL     1      19.704  -4.809  -6.317  1.00  0.00     0.159 HD
+ENDBRANCH  19  21
+ENDBRANCH   9  15
+ENDBRANCH   5   6
+ENDBRANCH   4   5
+ENDBRANCH   2   4
+BRANCH   2  26
+HETATM   26  O5  UNL     1      11.559  -1.860  -8.299  1.00  0.00    -0.307 OA
+HETATM   27  H14 UNL     1      10.594  -2.027  -8.153  1.00  0.00     0.222 HD
+ENDBRANCH   2  26
+ENDBRANCH   1   2
+BRANCH   1  28
+HETATM   28  P2  UNL     1       9.860  -1.082 -11.137  1.00  0.00     0.401 P 
+HETATM   29  O7  UNL     1       8.419  -0.984 -11.585  1.00  0.00    -0.631 OA
+BRANCH  28  30
+HETATM   30  O8  UNL     1      10.879  -0.727 -12.446  1.00  0.00    -0.307 OA
+HETATM   31  H15 UNL     1      10.332  -0.164 -13.048  1.00  0.00     0.222 HD
+ENDBRANCH  28  30
+BRANCH  28  32
+HETATM   32  O9  UNL     1      10.140  -2.672 -10.588  1.00  0.00    -0.294 OA
+BRANCH  32  33
+HETATM   33  C12 UNL     1       9.081  -3.492 -11.024  1.00  0.00     0.215 C 
+BRANCH  33  34
+HETATM   34  C13 UNL     1       8.375  -4.090  -9.804  1.00  0.00     0.180 C 
+HETATM   35  C14 UNL     1       9.188  -5.204  -9.161  1.00  0.00     0.182 C 
+HETATM   36  C15 UNL     1       8.116  -6.056  -8.509  1.00  0.00     0.198 C 
+HETATM   37  C16 UNL     1       6.838  -5.674  -9.277  1.00  0.00     0.262 C 
+HETATM   38  O10 UNL     1       7.129  -4.627 -10.179  1.00  0.00    -0.353 OA
+BRANCH  35  39
+HETATM   39  O12 UNL     1      10.108  -4.687  -8.234  1.00  0.00    -0.390 OA
+HETATM   40  H27 UNL     1      10.639  -4.002  -8.720  1.00  0.00     0.210 HD
+ENDBRANCH  35  39
+BRANCH  36  41
+HETATM   41  O11 UNL     1       7.983  -5.793  -7.131  1.00  0.00    -0.388 OA
+HETATM   42  H26 UNL     1       7.014  -5.698  -6.927  1.00  0.00     0.210 HD
+ENDBRANCH  36  41
+BRANCH  37  43
+HETATM   43  N3  UNL     1       6.312  -6.822 -10.015  1.00  0.00    -0.294 N 
+HETATM   44  C17 UNL     1       4.919  -7.180 -10.125  1.00  0.00     0.214 A 
+HETATM   45  N4  UNL     1       4.690  -8.434 -10.418  1.00  0.00    -0.236 NA
+HETATM   46  C18 UNL     1       5.973  -9.036 -10.518  1.00  0.00     0.149 A 
+HETATM   47  C19 UNL     1       6.312 -10.319 -10.638  1.00  0.00     0.155 A 
+HETATM   48  C21 UNL     1       6.962  -8.056 -10.257  1.00  0.00     0.167 A 
+HETATM   49  N5  UNL     1       7.717 -10.647 -10.536  1.00  0.00    -0.222 NA
+HETATM   50  C20 UNL     1       8.616  -9.723 -10.285  1.00  0.00     0.237 A 
+HETATM   51  N6  UNL     1       8.219  -8.344 -10.100  1.00  0.00    -0.222 NA
+BRANCH  47  52
+HETATM   52  N7  UNL     1       5.336 -11.344 -10.823  1.00  0.00    -0.382 N 
+HETATM   53  H24 UNL     1       5.100 -11.676 -11.784  1.00  0.00     0.157 HD
+HETATM   54  H25 UNL     1       4.829 -11.759 -10.010  1.00  0.00     0.157 HD
+ENDBRANCH  47  52
+ENDBRANCH  37  43
+ENDBRANCH  33  34
+ENDBRANCH  32  33
+ENDBRANCH  28  32
+ENDBRANCH   1  28
+TORSDOF 18
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -8.056      1.587      8.721
+REMARK INTER + INTRA:         -18.260
+REMARK INTER:                 -14.803
+REMARK INTRA:                  -3.457
+REMARK UNBOUND:                -3.374
+REMARK  18 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_4  and  C7_10 
+REMARK    2  A    between atoms: C5_6  and  C6_7 
+REMARK       I    between atoms: C6_7  and  N2_9 
+REMARK    3  A    between atoms: C8_11  and  O14_44 
+REMARK    4  A    between atoms: C9_12  and  O13_43 
+REMARK    5  A    between atoms: C10_13  and  C11_15 
+REMARK    6  A    between atoms: C11_15  and  O3_16 
+REMARK    7  A    between atoms: O3_16  and  P1_17 
+REMARK    8  A    between atoms: P1_17  and  O5_19 
+REMARK    9  A    between atoms: P1_17  and  O6_20 
+REMARK   10  A    between atoms: O6_20  and  P2_21 
+REMARK   11  A    between atoms: P2_21  and  O8_23 
+REMARK   12  A    between atoms: P2_21  and  O9_24 
+REMARK   13  A    between atoms: O9_24  and  C12_25 
+REMARK   14  A    between atoms: C12_25  and  C13_26 
+REMARK   15  A    between atoms: C14_27  and  O12_42 
+REMARK   16  A    between atoms: C15_28  and  O11_41 
+REMARK   17  A    between atoms: C16_29  and  N3_31 
+REMARK   18  A    between atoms: C19_35  and  N7_40 
+ROOT
+HETATM    1  O6  UNL     1       9.633  -1.133 -10.120  1.00  0.00    -0.195 OA
+ENDROOT
+BRANCH   1   2
+HETATM    2  P1  UNL     1       8.210  -0.711 -10.955  1.00  0.00     0.401 P 
+HETATM    3  O4  UNL     1       7.076  -0.560  -9.962  1.00  0.00    -0.631 OA
+BRANCH   2   4
+HETATM    4  O3  UNL     1       7.859  -1.981 -12.037  1.00  0.00    -0.294 OA
+BRANCH   4   5
+HETATM    5  C11 UNL     1       6.929  -2.852 -11.433  1.00  0.00     0.215 C 
+BRANCH   5   6
+HETATM    6  C10 UNL     1       7.622  -3.625 -10.306  1.00  0.00     0.180 C 
+HETATM    7  C9  UNL     1       8.758  -4.506 -10.828  1.00  0.00     0.182 C 
+HETATM    8  C8  UNL     1       8.800  -5.629  -9.816  1.00  0.00     0.198 C 
+HETATM    9  C7  UNL     1       7.368  -5.640  -9.257  1.00  0.00     0.259 C 
+HETATM   10  O2  UNL     1       6.690  -4.461  -9.656  1.00  0.00    -0.353 OA
+BRANCH   7  11
+HETATM   11  O13 UNL     1       9.987  -3.831 -10.968  1.00  0.00    -0.390 OA
+HETATM   12  H28 UNL     1      10.261  -3.858 -11.921  1.00  0.00     0.210 HD
+ENDBRANCH   7  11
+BRANCH   8  13
+HETATM   13  O14 UNL     1       9.751  -5.406  -8.799  1.00  0.00    -0.388 OA
+HETATM   14  H29 UNL     1      10.566  -5.018  -9.214  1.00  0.00     0.210 HD
+ENDBRANCH   8  13
+BRANCH   9  15
+HETATM   15  N1  UNL     1       6.642  -6.828  -9.729  1.00  0.00    -0.337 N 
+HETATM   16  C3  UNL     1       5.221  -6.781  -9.946  1.00  0.00     0.089 C 
+HETATM   17  C2  UNL     1       4.568  -7.846 -10.405  1.00  0.00    -0.005 C 
+HETATM   18  C1  UNL     1       5.262  -9.155 -10.663  1.00  0.00     0.074 C 
+HETATM   19  C5  UNL     1       6.776  -9.079 -10.628  1.00  0.00     0.028 C 
+HETATM   20  C4  UNL     1       7.391  -7.981 -10.152  1.00  0.00     0.106 C 
+BRANCH  19  21
+HETATM   21  C6  UNL     1       7.580 -10.242 -11.091  1.00  0.00     0.247 C 
+HETATM   22  O1  UNL     1       7.004 -11.295 -11.473  1.00  0.00    -0.268 OA
+HETATM   23  N2  UNL     1       9.010 -10.198 -11.104  1.00  0.00    -0.366 N 
+HETATM   24  H6  UNL     1       9.542  -9.338 -10.847  1.00  0.00     0.159 HD
+HETATM   25  H7  UNL     1       9.552 -11.038 -11.405  1.00  0.00     0.159 HD
+ENDBRANCH  19  21
+ENDBRANCH   9  15
+ENDBRANCH   5   6
+ENDBRANCH   4   5
+ENDBRANCH   2   4
+BRANCH   2  26
+HETATM   26  O5  UNL     1       8.424   0.732 -11.823  1.00  0.00    -0.307 OA
+HETATM   27  H14 UNL     1       8.598   1.426 -11.138  1.00  0.00     0.222 HD
+ENDBRANCH   2  26
+ENDBRANCH   1   2
+BRANCH   1  28
+HETATM   28  P2  UNL     1      10.419   0.301  -9.654  1.00  0.00     0.401 P 
+HETATM   29  O7  UNL     1      11.045   0.954 -10.866  1.00  0.00    -0.631 OA
+BRANCH  28  30
+HETATM   30  O8  UNL     1       9.332   1.386  -8.932  1.00  0.00    -0.307 OA
+HETATM   31  H15 UNL     1       8.813   1.764  -9.685  1.00  0.00     0.222 HD
+ENDBRANCH  28  30
+BRANCH  28  32
+HETATM   32  O9  UNL     1      11.664  -0.099  -8.560  1.00  0.00    -0.294 OA
+BRANCH  32  33
+HETATM   33  C12 UNL     1      12.846  -0.330  -9.290  1.00  0.00     0.215 C 
+BRANCH  33  34
+HETATM   34  C13 UNL     1      12.815  -1.753  -9.856  1.00  0.00     0.180 C 
+HETATM   35  C14 UNL     1      12.670  -2.802  -8.763  1.00  0.00     0.182 C 
+HETATM   36  C15 UNL     1      13.328  -4.017  -9.388  1.00  0.00     0.198 C 
+HETATM   37  C16 UNL     1      14.226  -3.415 -10.482  1.00  0.00     0.262 C 
+HETATM   38  O10 UNL     1      14.006  -2.022 -10.556  1.00  0.00    -0.353 OA
+BRANCH  35  39
+HETATM   39  O12 UNL     1      11.318  -3.018  -8.450  1.00  0.00    -0.390 OA
+HETATM   40  H27 UNL     1      11.056  -2.290  -7.826  1.00  0.00     0.210 HD
+ENDBRANCH  35  39
+BRANCH  36  41
+HETATM   41  O11 UNL     1      12.390  -4.917  -9.933  1.00  0.00    -0.388 OA
+HETATM   42  H26 UNL     1      12.889  -5.686 -10.318  1.00  0.00     0.210 HD
+ENDBRANCH  36  41
+BRANCH  37  43
+HETATM   43  N3  UNL     1      15.637  -3.672 -10.195  1.00  0.00    -0.294 N 
+HETATM   44  C17 UNL     1      16.604  -4.183 -11.136  1.00  0.00     0.214 A 
+HETATM   45  N4  UNL     1      17.649  -4.758 -10.600  1.00  0.00    -0.236 NA
+HETATM   46  C18 UNL     1      17.442  -4.680  -9.197  1.00  0.00     0.149 A 
+HETATM   47  C19 UNL     1      18.116  -5.247  -8.197  1.00  0.00     0.155 A 
+HETATM   48  C21 UNL     1      16.207  -4.031  -8.950  1.00  0.00     0.167 A 
+HETATM   49  N5  UNL     1      17.557  -5.129  -6.868  1.00  0.00    -0.222 NA
+HETATM   50  C20 UNL     1      16.406  -4.530  -6.664  1.00  0.00     0.237 A 
+HETATM   51  N6  UNL     1      15.662  -3.972  -7.773  1.00  0.00    -0.222 NA
+BRANCH  47  52
+HETATM   52  N7  UNL     1      19.323  -5.977  -8.418  1.00  0.00    -0.382 N 
+HETATM   53  H24 UNL     1      19.957  -5.715  -9.205  1.00  0.00     0.157 HD
+HETATM   54  H25 UNL     1      19.579  -6.790  -7.815  1.00  0.00     0.157 HD
+ENDBRANCH  47  52
+ENDBRANCH  37  43
+ENDBRANCH  33  34
+ENDBRANCH  32  33
+ENDBRANCH  28  32
+ENDBRANCH   1  28
+TORSDOF 18
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -8.007      2.171      9.201
+REMARK INTER + INTRA:         -18.169
+REMARK INTER:                 -15.727
+REMARK INTRA:                  -2.441
+REMARK UNBOUND:                -3.374
+REMARK  18 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_4  and  C7_10 
+REMARK    2  A    between atoms: C5_6  and  C6_7 
+REMARK       I    between atoms: C6_7  and  N2_9 
+REMARK    3  A    between atoms: C8_11  and  O14_44 
+REMARK    4  A    between atoms: C9_12  and  O13_43 
+REMARK    5  A    between atoms: C10_13  and  C11_15 
+REMARK    6  A    between atoms: C11_15  and  O3_16 
+REMARK    7  A    between atoms: O3_16  and  P1_17 
+REMARK    8  A    between atoms: P1_17  and  O5_19 
+REMARK    9  A    between atoms: P1_17  and  O6_20 
+REMARK   10  A    between atoms: O6_20  and  P2_21 
+REMARK   11  A    between atoms: P2_21  and  O8_23 
+REMARK   12  A    between atoms: P2_21  and  O9_24 
+REMARK   13  A    between atoms: O9_24  and  C12_25 
+REMARK   14  A    between atoms: C12_25  and  C13_26 
+REMARK   15  A    between atoms: C14_27  and  O12_42 
+REMARK   16  A    between atoms: C15_28  and  O11_41 
+REMARK   17  A    between atoms: C16_29  and  N3_31 
+REMARK   18  A    between atoms: C19_35  and  N7_40 
+ROOT
+HETATM    1  O6  UNL     1      11.414  -0.247 -11.134  1.00  0.00    -0.195 OA
+ENDROOT
+BRANCH   1   2
+HETATM    2  P1  UNL     1      10.063  -1.231 -10.810  1.00  0.00     0.401 P 
+HETATM    3  O4  UNL     1       9.210  -0.573  -9.746  1.00  0.00    -0.631 OA
+BRANCH   2   4
+HETATM    4  O3  UNL     1      10.649  -2.725 -10.230  1.00  0.00    -0.294 OA
+BRANCH   4   5
+HETATM    5  C11 UNL     1       9.706  -3.731 -10.527  1.00  0.00     0.215 C 
+BRANCH   5   6
+HETATM    6  C10 UNL     1       8.952  -4.109  -9.249  1.00  0.00     0.180 C 
+HETATM    7  C9  UNL     1       9.670  -5.209  -8.463  1.00  0.00     0.182 C 
+HETATM    8  C8  UNL     1       8.533  -5.899  -7.745  1.00  0.00     0.198 C 
+HETATM    9  C7  UNL     1       7.323  -5.594  -8.643  1.00  0.00     0.259 C 
+HETATM   10  O2  UNL     1       7.663  -4.581  -9.574  1.00  0.00    -0.353 OA
+BRANCH   7  11
+HETATM   11  O13 UNL     1      10.673  -4.731  -7.597  1.00  0.00    -0.390 OA
+HETATM   12  H28 UNL     1      10.267  -4.090  -6.957  1.00  0.00     0.210 HD
+ENDBRANCH   7  11
+BRANCH   8  13
+HETATM   13  O14 UNL     1       8.342  -5.410  -6.436  1.00  0.00    -0.388 OA
+HETATM   14  H29 UNL     1       8.176  -4.432  -6.489  1.00  0.00     0.210 HD
+ENDBRANCH   8  13
+BRANCH   9  15
+HETATM   15  N1  UNL     1       6.888  -6.808  -9.349  1.00  0.00    -0.337 N 
+HETATM   16  C3  UNL     1       5.584  -6.880  -9.949  1.00  0.00     0.089 C 
+HETATM   17  C2  UNL     1       5.202  -7.966 -10.617  1.00  0.00    -0.005 C 
+HETATM   18  C1  UNL     1       6.081  -9.181 -10.731  1.00  0.00     0.074 C 
+HETATM   19  C5  UNL     1       7.511  -8.964 -10.275  1.00  0.00     0.028 C 
+HETATM   20  C4  UNL     1       7.848  -7.850  -9.600  1.00  0.00     0.106 C 
+BRANCH  19  21
+HETATM   21  C6  UNL     1       8.535 -10.008 -10.548  1.00  0.00     0.247 C 
+HETATM   22  O1  UNL     1       9.499 -10.168  -9.754  1.00  0.00    -0.268 OA
+HETATM   23  N2  UNL     1       8.457 -10.838 -11.711  1.00  0.00    -0.366 N 
+HETATM   24  H6  UNL     1       7.657 -10.786 -12.378  1.00  0.00     0.159 HD
+HETATM   25  H7  UNL     1       9.204 -11.545 -11.895  1.00  0.00     0.159 HD
+ENDBRANCH  19  21
+ENDBRANCH   9  15
+ENDBRANCH   5   6
+ENDBRANCH   4   5
+ENDBRANCH   2   4
+BRANCH   2  26
+HETATM   26  O5  UNL     1       9.150  -1.488 -12.217  1.00  0.00    -0.307 OA
+HETATM   27  H14 UNL     1       8.265  -1.801 -11.901  1.00  0.00     0.222 HD
+ENDBRANCH   2  26
+ENDBRANCH   1   2
+BRANCH   1  28
+HETATM   28  P2  UNL     1      12.302  -0.076  -9.694  1.00  0.00     0.401 P 
+HETATM   29  O7  UNL     1      12.429   1.390  -9.347  1.00  0.00    -0.631 OA
+BRANCH  28  30
+HETATM   30  O8  UNL     1      11.549  -0.892  -8.411  1.00  0.00    -0.307 OA
+HETATM   31  H15 UNL     1      11.408  -0.200  -7.718  1.00  0.00     0.222 HD
+ENDBRANCH  28  30
+BRANCH  28  32
+HETATM   32  O9  UNL     1      13.868  -0.701  -9.950  1.00  0.00    -0.294 OA
+BRANCH  32  33
+HETATM   33  C12 UNL     1      13.918  -1.273 -11.236  1.00  0.00     0.215 C 
+BRANCH  33  34
+HETATM   34  C13 UNL     1      14.098  -2.789 -11.103  1.00  0.00     0.180 C 
+HETATM   35  C14 UNL     1      14.292  -3.218  -9.656  1.00  0.00     0.182 C 
+HETATM   36  C15 UNL     1      15.096  -4.495  -9.800  1.00  0.00     0.198 C 
+HETATM   37  C16 UNL     1      15.723  -4.370 -11.199  1.00  0.00     0.262 C 
+HETATM   38  O10 UNL     1      15.227  -3.208 -11.832  1.00  0.00    -0.353 OA
+BRANCH  35  39
+HETATM   39  O12 UNL     1      13.056  -3.423  -9.022  1.00  0.00    -0.390 OA
+HETATM   40  H27 UNL     1      13.263  -3.718  -8.096  1.00  0.00     0.210 HD
+ENDBRANCH  35  39
+BRANCH  36  41
+HETATM   41  O11 UNL     1      14.294  -5.650  -9.700  1.00  0.00    -0.388 OA
+HETATM   42  H26 UNL     1      13.937  -5.857 -10.604  1.00  0.00     0.210 HD
+ENDBRANCH  36  41
+BRANCH  37  43
+HETATM   43  N3  UNL     1      17.181  -4.293 -11.110  1.00  0.00    -0.294 N 
+HETATM   44  C17 UNL     1      18.097  -4.462 -12.212  1.00  0.00     0.214 A 
+HETATM   45  N4  UNL     1      19.313  -4.805 -11.874  1.00  0.00    -0.236 NA
+HETATM   46  C18 UNL     1      19.294  -4.906 -10.457  1.00  0.00     0.149 A 
+HETATM   47  C19 UNL     1      20.217  -5.375  -9.618  1.00  0.00     0.155 A 
+HETATM   48  C21 UNL     1      17.989  -4.609  -9.993  1.00  0.00     0.167 A 
+HETATM   49  N5  UNL     1      19.840  -5.519  -8.229  1.00  0.00    -0.222 NA
+HETATM   50  C20 UNL     1      18.622  -5.244  -7.822  1.00  0.00     0.237 A 
+HETATM   51  N6  UNL     1      17.618  -4.792  -8.762  1.00  0.00    -0.222 NA
+BRANCH  47  52
+HETATM   52  N7  UNL     1      21.517  -5.760 -10.064  1.00  0.00    -0.382 N 
+HETATM   53  H24 UNL     1      22.177  -6.234  -9.409  1.00  0.00     0.157 HD
+HETATM   54  H25 UNL     1      21.836  -5.556 -11.038  1.00  0.00     0.157 HD
+ENDBRANCH  47  52
+ENDBRANCH  37  43
+ENDBRANCH  33  34
+ENDBRANCH  32  33
+ENDBRANCH  28  32
+ENDBRANCH   1  28
+TORSDOF 18
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -8.003      2.751      9.297
+REMARK INTER + INTRA:         -18.161
+REMARK INTER:                 -14.687
+REMARK INTRA:                  -3.474
+REMARK UNBOUND:                -3.374
+REMARK  18 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_4  and  C7_10 
+REMARK    2  A    between atoms: C5_6  and  C6_7 
+REMARK       I    between atoms: C6_7  and  N2_9 
+REMARK    3  A    between atoms: C8_11  and  O14_44 
+REMARK    4  A    between atoms: C9_12  and  O13_43 
+REMARK    5  A    between atoms: C10_13  and  C11_15 
+REMARK    6  A    between atoms: C11_15  and  O3_16 
+REMARK    7  A    between atoms: O3_16  and  P1_17 
+REMARK    8  A    between atoms: P1_17  and  O5_19 
+REMARK    9  A    between atoms: P1_17  and  O6_20 
+REMARK   10  A    between atoms: O6_20  and  P2_21 
+REMARK   11  A    between atoms: P2_21  and  O8_23 
+REMARK   12  A    between atoms: P2_21  and  O9_24 
+REMARK   13  A    between atoms: O9_24  and  C12_25 
+REMARK   14  A    between atoms: C12_25  and  C13_26 
+REMARK   15  A    between atoms: C14_27  and  O12_42 
+REMARK   16  A    between atoms: C15_28  and  O11_41 
+REMARK   17  A    between atoms: C16_29  and  N3_31 
+REMARK   18  A    between atoms: C19_35  and  N7_40 
+ROOT
+HETATM    1  O6  UNL     1      10.250  -3.253  -9.732  1.00  0.00    -0.195 OA
+ENDROOT
+BRANCH   1   2
+HETATM    2  P1  UNL     1      11.140  -4.279  -8.706  1.00  0.00     0.401 P 
+HETATM    3  O4  UNL     1      12.443  -4.653  -9.382  1.00  0.00    -0.631 OA
+BRANCH   2   4
+HETATM    4  O3  UNL     1      10.204  -5.683  -8.452  1.00  0.00    -0.294 OA
+BRANCH   4   5
+HETATM    5  C11 UNL     1       9.015  -5.323  -7.786  1.00  0.00     0.215 C 
+BRANCH   5   6
+HETATM    6  C10 UNL     1       7.861  -6.181  -8.313  1.00  0.00     0.180 C 
+HETATM    7  C9  UNL     1       8.205  -6.850  -9.646  1.00  0.00     0.182 C 
+HETATM    8  C8  UNL     1       6.851  -7.000 -10.301  1.00  0.00     0.198 C 
+HETATM    9  C7  UNL     1       6.024  -5.885  -9.642  1.00  0.00     0.259 C 
+HETATM   10  O2  UNL     1       6.719  -5.379  -8.514  1.00  0.00    -0.353 OA
+BRANCH   7  11
+HETATM   11  O13 UNL     1       8.902  -8.067  -9.512  1.00  0.00    -0.390 OA
+HETATM   12  H28 UNL     1       8.602  -8.689 -10.225  1.00  0.00     0.210 HD
+ENDBRANCH   7  11
+BRANCH   8  13
+HETATM   13  O14 UNL     1       6.279  -8.269 -10.078  1.00  0.00    -0.388 OA
+HETATM   14  H29 UNL     1       7.003  -8.949 -10.115  1.00  0.00     0.210 HD
+ENDBRANCH   8  13
+BRANCH   9  15
+HETATM   15  N1  UNL     1       5.760  -4.804 -10.602  1.00  0.00    -0.337 N 
+HETATM   16  C3  UNL     1       4.431  -4.574 -11.101  1.00  0.00     0.089 C 
+HETATM   17  C2  UNL     1       4.185  -3.575 -11.945  1.00  0.00    -0.005 C 
+HETATM   18  C1  UNL     1       5.278  -2.680 -12.460  1.00  0.00     0.074 C 
+HETATM   19  C5  UNL     1       6.603  -2.829 -11.735  1.00  0.00     0.028 C 
+HETATM   20  C4  UNL     1       6.804  -3.859 -10.893  1.00  0.00     0.106 C 
+BRANCH  19  21
+HETATM   21  C6  UNL     1       7.693  -1.849 -11.989  1.00  0.00     0.247 C 
+HETATM   22  O1  UNL     1       8.569  -2.093 -12.860  1.00  0.00    -0.268 OA
+HETATM   23  N2  UNL     1       7.777  -0.626 -11.253  1.00  0.00    -0.366 N 
+HETATM   24  H6  UNL     1       7.054  -0.346 -10.555  1.00  0.00     0.159 HD
+HETATM   25  H7  UNL     1       8.569   0.033 -11.430  1.00  0.00     0.159 HD
+ENDBRANCH  19  21
+ENDBRANCH   9  15
+ENDBRANCH   5   6
+ENDBRANCH   4   5
+ENDBRANCH   2   4
+BRANCH   2  26
+HETATM   26  O5  UNL     1      11.449  -3.526  -7.217  1.00  0.00    -0.307 OA
+HETATM   27  H14 UNL     1      11.298  -4.227  -6.533  1.00  0.00     0.222 HD
+ENDBRANCH   2  26
+ENDBRANCH   1   2
+BRANCH   1  28
+HETATM   28  P2  UNL     1      11.141  -1.821  -9.950  1.00  0.00     0.401 P 
+HETATM   29  O7  UNL     1      10.292  -0.631  -9.562  1.00  0.00    -0.631 OA
+BRANCH  28  30
+HETATM   30  O8  UNL     1      12.554  -1.831  -9.011  1.00  0.00    -0.307 OA
+HETATM   31  H15 UNL     1      12.262  -2.142  -8.118  1.00  0.00     0.222 HD
+ENDBRANCH  28  30
+BRANCH  28  32
+HETATM   32  O9  UNL     1      11.534  -1.678 -11.603  1.00  0.00    -0.294 OA
+BRANCH  32  33
+HETATM   33  C12 UNL     1      12.782  -1.035 -11.715  1.00  0.00     0.215 C 
+BRANCH  33  34
+HETATM   34  C13 UNL     1      13.747  -1.944 -12.484  1.00  0.00     0.180 C 
+HETATM   35  C14 UNL     1      13.189  -3.348 -12.665  1.00  0.00     0.182 C 
+HETATM   36  C15 UNL     1      14.448  -4.186 -12.778  1.00  0.00     0.198 C 
+HETATM   37  C16 UNL     1      15.526  -3.304 -12.124  1.00  0.00     0.262 C 
+HETATM   38  O10 UNL     1      14.968  -2.051 -11.791  1.00  0.00    -0.353 OA
+BRANCH  35  39
+HETATM   39  O12 UNL     1      12.382  -3.425 -13.812  1.00  0.00    -0.390 OA
+HETATM   40  H27 UNL     1      12.783  -4.127 -14.389  1.00  0.00     0.210 HD
+ENDBRANCH  35  39
+BRANCH  36  41
+HETATM   41  O11 UNL     1      14.776  -4.489 -14.115  1.00  0.00    -0.388 OA
+HETATM   42  H26 UNL     1      15.747  -4.317 -14.241  1.00  0.00     0.210 HD
+ENDBRANCH  36  41
+BRANCH  37  43
+HETATM   43  N3  UNL     1      16.054  -3.939 -10.917  1.00  0.00    -0.294 N 
+HETATM   44  C17 UNL     1      15.634  -3.651  -9.566  1.00  0.00     0.214 A 
+HETATM   45  N4  UNL     1      16.501  -3.963  -8.638  1.00  0.00    -0.236 NA
+HETATM   46  C18 UNL     1      17.620  -4.496  -9.333  1.00  0.00     0.149 A 
+HETATM   47  C19 UNL     1      18.833  -4.817  -8.887  1.00  0.00     0.155 A 
+HETATM   48  C21 UNL     1      17.353  -4.467 -10.724  1.00  0.00     0.167 A 
+HETATM   49  N5  UNL     1      19.831  -5.171  -9.871  1.00  0.00    -0.222 NA
+HETATM   50  C20 UNL     1      19.564  -5.130 -11.156  1.00  0.00     0.237 A 
+HETATM   51  N6  UNL     1      18.256  -4.722 -11.622  1.00  0.00    -0.222 NA
+BRANCH  47  52
+HETATM   52  N7  UNL     1      19.161  -4.781  -7.497  1.00  0.00    -0.382 N 
+HETATM   53  H24 UNL     1      18.581  -4.219  -6.836  1.00  0.00     0.157 HD
+HETATM   54  H25 UNL     1      19.992  -5.294  -7.125  1.00  0.00     0.157 HD
+ENDBRANCH  47  52
+ENDBRANCH  37  43
+ENDBRANCH  33  34
+ENDBRANCH  32  33
+ENDBRANCH  28  32
+ENDBRANCH   1  28
+TORSDOF 18
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -7.887      2.021      3.633
+REMARK INTER + INTRA:         -17.948
+REMARK INTER:                 -14.016
+REMARK INTRA:                  -3.932
+REMARK UNBOUND:                -3.374
+REMARK  18 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_4  and  C7_10 
+REMARK    2  A    between atoms: C5_6  and  C6_7 
+REMARK       I    between atoms: C6_7  and  N2_9 
+REMARK    3  A    between atoms: C8_11  and  O14_44 
+REMARK    4  A    between atoms: C9_12  and  O13_43 
+REMARK    5  A    between atoms: C10_13  and  C11_15 
+REMARK    6  A    between atoms: C11_15  and  O3_16 
+REMARK    7  A    between atoms: O3_16  and  P1_17 
+REMARK    8  A    between atoms: P1_17  and  O5_19 
+REMARK    9  A    between atoms: P1_17  and  O6_20 
+REMARK   10  A    between atoms: O6_20  and  P2_21 
+REMARK   11  A    between atoms: P2_21  and  O8_23 
+REMARK   12  A    between atoms: P2_21  and  O9_24 
+REMARK   13  A    between atoms: O9_24  and  C12_25 
+REMARK   14  A    between atoms: C12_25  and  C13_26 
+REMARK   15  A    between atoms: C14_27  and  O12_42 
+REMARK   16  A    between atoms: C15_28  and  O11_41 
+REMARK   17  A    between atoms: C16_29  and  N3_31 
+REMARK   18  A    between atoms: C19_35  and  N7_40 
+ROOT
+HETATM    1  O6  UNL     1       9.118   0.790 -11.374  1.00  0.00    -0.195 OA
+ENDROOT
+BRANCH   1   2
+HETATM    2  P1  UNL     1      10.617   1.033 -10.604  1.00  0.00     0.401 P 
+HETATM    3  O4  UNL     1      11.006   2.493 -10.718  1.00  0.00    -0.631 OA
+BRANCH   2   4
+HETATM    4  O3  UNL     1      11.768   0.070 -11.415  1.00  0.00    -0.294 OA
+BRANCH   4   5
+HETATM    5  C11 UNL     1      12.613  -0.532 -10.460  1.00  0.00     0.215 C 
+BRANCH   5   6
+HETATM    6  C10 UNL     1      12.308  -2.031 -10.390  1.00  0.00     0.180 C 
+HETATM    7  C9  UNL     1      12.390  -2.568  -8.959  1.00  0.00     0.182 C 
+HETATM    8  C8  UNL     1      12.775  -4.014  -9.169  1.00  0.00     0.198 C 
+HETATM    9  C7  UNL     1      13.482  -3.988 -10.533  1.00  0.00     0.259 C 
+HETATM   10  O2  UNL     1      13.237  -2.747 -11.174  1.00  0.00    -0.353 OA
+BRANCH   7  11
+HETATM   11  O13 UNL     1      11.202  -2.405  -8.219  1.00  0.00    -0.390 OA
+HETATM   12  H28 UNL     1      11.124  -1.456  -7.940  1.00  0.00     0.210 HD
+ENDBRANCH   7  11
+BRANCH   8  13
+HETATM   13  O14 UNL     1      11.659  -4.876  -9.181  1.00  0.00    -0.388 OA
+HETATM   14  H29 UNL     1      10.837  -4.323  -9.112  1.00  0.00     0.210 HD
+ENDBRANCH   8  13
+BRANCH   9  15
+HETATM   15  N1  UNL     1      14.928  -4.196 -10.367  1.00  0.00    -0.337 N 
+HETATM   16  C3  UNL     1      15.810  -4.154 -11.501  1.00  0.00     0.089 C 
+HETATM   17  C2  UNL     1      17.123  -4.310 -11.347  1.00  0.00    -0.005 C 
+HETATM   18  C1  UNL     1      17.739  -4.592 -10.005  1.00  0.00     0.074 C 
+HETATM   19  C5  UNL     1      16.796  -4.406  -8.832  1.00  0.00     0.028 C 
+HETATM   20  C4  UNL     1      15.476  -4.255  -9.038  1.00  0.00     0.106 C 
+BRANCH  19  21
+HETATM   21  C6  UNL     1      17.337  -4.428  -7.446  1.00  0.00     0.247 C 
+HETATM   22  O1  UNL     1      18.514  -4.824  -7.235  1.00  0.00    -0.268 OA
+HETATM   23  N2  UNL     1      16.540  -4.014  -6.332  1.00  0.00    -0.366 N 
+HETATM   24  H6  UNL     1      15.578  -3.630  -6.449  1.00  0.00     0.159 HD
+HETATM   25  H7  UNL     1      16.933  -4.066  -5.366  1.00  0.00     0.159 HD
+ENDBRANCH  19  21
+ENDBRANCH   9  15
+ENDBRANCH   5   6
+ENDBRANCH   4   5
+ENDBRANCH   2   4
+BRANCH   2  26
+HETATM   26  O5  UNL     1      10.541   0.574  -8.972  1.00  0.00    -0.307 OA
+HETATM   27  H14 UNL     1      10.843   1.368  -8.462  1.00  0.00     0.222 HD
+ENDBRANCH   2  26
+ENDBRANCH   1   2
+BRANCH   1  28
+HETATM   28  P2  UNL     1       7.893   1.341 -10.331  1.00  0.00     0.401 P 
+HETATM   29  O7  UNL     1       7.563   0.263  -9.322  1.00  0.00    -0.631 OA
+BRANCH  28  30
+HETATM   30  O8  UNL     1       8.373   2.746  -9.512  1.00  0.00    -0.307 OA
+HETATM   31  H15 UNL     1       9.311   2.577  -9.247  1.00  0.00     0.222 HD
+ENDBRANCH  28  30
+BRANCH  28  32
+HETATM   32  O9  UNL     1       6.495   1.648 -11.258  1.00  0.00    -0.294 OA
+BRANCH  32  33
+HETATM   33  C12 UNL     1       6.716   1.186 -12.570  1.00  0.00     0.215 C 
+BRANCH  33  34
+HETATM   34  C13 UNL     1       6.018  -0.166 -12.749  1.00  0.00     0.180 C 
+HETATM   35  C14 UNL     1       4.900  -0.371 -11.738  1.00  0.00     0.182 C 
+HETATM   36  C15 UNL     1       4.841  -1.882 -11.619  1.00  0.00     0.198 C 
+HETATM   37  C16 UNL     1       6.225  -2.335 -12.116  1.00  0.00     0.262 C 
+HETATM   38  O10 UNL     1       6.944  -1.214 -12.586  1.00  0.00    -0.353 OA
+BRANCH  35  39
+HETATM   39  O12 UNL     1       3.695   0.184 -12.200  1.00  0.00    -0.390 OA
+HETATM   40  H27 UNL     1       3.924   0.716 -13.007  1.00  0.00     0.210 HD
+ENDBRANCH  35  39
+BRANCH  36  41
+HETATM   41  O11 UNL     1       3.808  -2.444 -12.397  1.00  0.00    -0.388 OA
+HETATM   42  H26 UNL     1       4.168  -2.619 -13.307  1.00  0.00     0.210 HD
+ENDBRANCH  36  41
+BRANCH  37  43
+HETATM   43  N3  UNL     1       6.977  -2.982 -11.041  1.00  0.00    -0.294 N 
+HETATM   44  C17 UNL     1       8.386  -2.807 -10.782  1.00  0.00     0.214 A 
+HETATM   45  N4  UNL     1       8.949  -3.774 -10.105  1.00  0.00    -0.236 NA
+HETATM   46  C18 UNL     1       7.912  -4.715  -9.862  1.00  0.00     0.149 A 
+HETATM   47  C19 UNL     1       7.972  -5.947  -9.358  1.00  0.00     0.155 A 
+HETATM   48  C21 UNL     1       6.713  -4.238 -10.446  1.00  0.00     0.167 A 
+HETATM   49  N5  UNL     1       6.763  -6.740  -9.396  1.00  0.00    -0.222 NA
+HETATM   50  C20 UNL     1       5.664  -6.280  -9.950  1.00  0.00     0.237 A 
+HETATM   51  N6  UNL     1       5.638  -4.961 -10.544  1.00  0.00    -0.222 NA
+BRANCH  47  52
+HETATM   52  N7  UNL     1       9.183  -6.489  -8.832  1.00  0.00    -0.382 N 
+HETATM   53  H24 UNL     1       9.568  -7.381  -9.215  1.00  0.00     0.157 HD
+HETATM   54  H25 UNL     1       9.689  -6.020  -8.049  1.00  0.00     0.157 HD
+ENDBRANCH  47  52
+ENDBRANCH  37  43
+ENDBRANCH  33  34
+ENDBRANCH  32  33
+ENDBRANCH  28  32
+ENDBRANCH   1  28
+TORSDOF 18
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -7.714      1.886      3.001
+REMARK INTER + INTRA:         -17.628
+REMARK INTER:                 -13.988
+REMARK INTRA:                  -3.640
+REMARK UNBOUND:                -3.374
+REMARK  18 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_4  and  C7_10 
+REMARK    2  A    between atoms: C5_6  and  C6_7 
+REMARK       I    between atoms: C6_7  and  N2_9 
+REMARK    3  A    between atoms: C8_11  and  O14_44 
+REMARK    4  A    between atoms: C9_12  and  O13_43 
+REMARK    5  A    between atoms: C10_13  and  C11_15 
+REMARK    6  A    between atoms: C11_15  and  O3_16 
+REMARK    7  A    between atoms: O3_16  and  P1_17 
+REMARK    8  A    between atoms: P1_17  and  O5_19 
+REMARK    9  A    between atoms: P1_17  and  O6_20 
+REMARK   10  A    between atoms: O6_20  and  P2_21 
+REMARK   11  A    between atoms: P2_21  and  O8_23 
+REMARK   12  A    between atoms: P2_21  and  O9_24 
+REMARK   13  A    between atoms: O9_24  and  C12_25 
+REMARK   14  A    between atoms: C12_25  and  C13_26 
+REMARK   15  A    between atoms: C14_27  and  O12_42 
+REMARK   16  A    between atoms: C15_28  and  O11_41 
+REMARK   17  A    between atoms: C16_29  and  N3_31 
+REMARK   18  A    between atoms: C19_35  and  N7_40 
+ROOT
+HETATM    1  O6  UNL     1      10.935   0.995  -9.422  1.00  0.00    -0.195 OA
+ENDROOT
+BRANCH   1   2
+HETATM    2  P1  UNL     1      12.524   1.050 -10.031  1.00  0.00     0.401 P 
+HETATM    3  O4  UNL     1      12.741   2.370 -10.740  1.00  0.00    -0.631 OA
+BRANCH   2   4
+HETATM    4  O3  UNL     1      12.688  -0.232 -11.144  1.00  0.00    -0.294 OA
+BRANCH   4   5
+HETATM    5  C11 UNL     1      13.810  -1.006 -10.787  1.00  0.00     0.215 C 
+BRANCH   5   6
+HETATM    6  C10 UNL     1      13.360  -2.442 -10.495  1.00  0.00     0.180 C 
+HETATM    7  C9  UNL     1      12.802  -2.593  -9.079  1.00  0.00     0.182 C 
+HETATM    8  C8  UNL     1      13.099  -4.039  -8.757  1.00  0.00     0.198 C 
+HETATM    9  C7  UNL     1      14.298  -4.354  -9.666  1.00  0.00     0.259 C 
+HETATM   10  O2  UNL     1      14.454  -3.322 -10.625  1.00  0.00    -0.353 OA
+BRANCH   7  11
+HETATM   11  O13 UNL     1      11.438  -2.261  -8.963  1.00  0.00    -0.390 OA
+HETATM   12  H28 UNL     1      11.240  -2.040  -8.017  1.00  0.00     0.210 HD
+ENDBRANCH   7  11
+BRANCH   8  13
+HETATM   13  O14 UNL     1      12.008  -4.890  -9.028  1.00  0.00    -0.388 OA
+HETATM   14  H29 UNL     1      11.311  -4.733  -8.338  1.00  0.00     0.210 HD
+ENDBRANCH   8  13
+BRANCH   9  15
+HETATM   15  N1  UNL     1      15.525  -4.495  -8.868  1.00  0.00    -0.337 N 
+HETATM   16  C3  UNL     1      15.493  -4.341  -7.439  1.00  0.00     0.089 C 
+HETATM   17  C2  UNL     1      16.596  -4.501  -6.712  1.00  0.00    -0.005 C 
+HETATM   18  C1  UNL     1      17.930  -4.793  -7.344  1.00  0.00     0.074 C 
+HETATM   19  C5  UNL     1      17.859  -5.160  -8.813  1.00  0.00     0.028 C 
+HETATM   20  C4  UNL     1      16.721  -4.977  -9.506  1.00  0.00     0.106 C 
+BRANCH  19  21
+HETATM   21  C6  UNL     1      19.070  -5.692  -9.496  1.00  0.00     0.247 C 
+HETATM   22  O1  UNL     1      19.359  -5.304 -10.659  1.00  0.00    -0.268 OA
+HETATM   23  N2  UNL     1      19.918  -6.653  -8.861  1.00  0.00    -0.366 N 
+HETATM   24  H6  UNL     1      19.758  -6.974  -7.881  1.00  0.00     0.159 HD
+HETATM   25  H7  UNL     1      20.746  -7.032  -9.372  1.00  0.00     0.159 HD
+ENDBRANCH  19  21
+ENDBRANCH   9  15
+ENDBRANCH   5   6
+ENDBRANCH   4   5
+ENDBRANCH   2   4
+BRANCH   2  26
+HETATM   26  O5  UNL     1      13.658   0.864  -8.781  1.00  0.00    -0.307 OA
+HETATM   27  H14 UNL     1      13.463   1.594  -8.141  1.00  0.00     0.222 HD
+ENDBRANCH   2  26
+ENDBRANCH   1   2
+BRANCH   1  28
+HETATM   28  P2  UNL     1       9.896   1.661 -10.593  1.00  0.00     0.401 P 
+HETATM   29  O7  UNL     1       9.818   3.160 -10.407  1.00  0.00    -0.631 OA
+BRANCH  28  30
+HETATM   30  O8  UNL     1      10.444   1.319 -12.161  1.00  0.00    -0.307 OA
+HETATM   31  H15 UNL     1       9.692   1.571 -12.753  1.00  0.00     0.222 HD
+ENDBRANCH  28  30
+BRANCH  28  32
+HETATM   32  O9  UNL     1       8.337   1.013 -10.359  1.00  0.00    -0.294 OA
+BRANCH  32  33
+HETATM   33  C12 UNL     1       8.098   0.047 -11.356  1.00  0.00     0.215 C 
+BRANCH  33  34
+HETATM   34  C13 UNL     1       8.781  -1.264 -10.957  1.00  0.00     0.180 C 
+HETATM   35  C14 UNL     1       9.301  -2.030 -12.165  1.00  0.00     0.182 C 
+HETATM   36  C15 UNL     1       9.279  -3.465 -11.676  1.00  0.00     0.198 C 
+HETATM   37  C16 UNL     1       8.278  -3.430 -10.508  1.00  0.00     0.262 C 
+HETATM   38  O10 UNL     1       7.872  -2.098 -10.278  1.00  0.00    -0.353 OA
+BRANCH  35  39
+HETATM   39  O12 UNL     1      10.590  -1.597 -12.518  1.00  0.00    -0.390 OA
+HETATM   40  H27 UNL     1      10.480  -0.700 -12.931  1.00  0.00     0.210 HD
+ENDBRANCH  35  39
+BRANCH  36  41
+HETATM   41  O11 UNL     1      10.548  -3.909 -11.250  1.00  0.00    -0.388 OA
+HETATM   42  H26 UNL     1      10.425  -4.440 -10.418  1.00  0.00     0.210 HD
+ENDBRANCH  36  41
+BRANCH  37  43
+HETATM   43  N3  UNL     1       7.105  -4.253 -10.806  1.00  0.00    -0.294 N 
+HETATM   44  C17 UNL     1       5.736  -3.797 -10.787  1.00  0.00     0.214 A 
+HETATM   45  N4  UNL     1       4.841  -4.738 -10.631  1.00  0.00    -0.236 NA
+HETATM   46  C18 UNL     1       5.582  -5.945 -10.517  1.00  0.00     0.149 A 
+HETATM   47  C19 UNL     1       5.178  -7.171 -10.188  1.00  0.00     0.155 A 
+HETATM   48  C21 UNL     1       6.963  -5.647 -10.608  1.00  0.00     0.167 A 
+HETATM   49  N5  UNL     1       6.200  -8.173  -9.977  1.00  0.00    -0.222 NA
+HETATM   50  C20 UNL     1       7.475  -7.872 -10.059  1.00  0.00     0.237 A 
+HETATM   51  N6  UNL     1       7.893  -6.519 -10.361  1.00  0.00    -0.222 NA
+BRANCH  47  52
+HETATM   52  N7  UNL     1       3.798  -7.490 -10.009  1.00  0.00    -0.382 N 
+HETATM   53  H24 UNL     1       3.148  -6.787  -9.592  1.00  0.00     0.157 HD
+HETATM   54  H25 UNL     1       3.422  -8.429 -10.270  1.00  0.00     0.157 HD
+ENDBRANCH  47  52
+ENDBRANCH  37  43
+ENDBRANCH  33  34
+ENDBRANCH  32  33
+ENDBRANCH  28  32
+ENDBRANCH   1  28
+TORSDOF 18
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -7.570      2.185      3.808
+REMARK INTER + INTRA:         -17.361
+REMARK INTER:                 -15.034
+REMARK INTRA:                  -2.327
+REMARK UNBOUND:                -3.374
+REMARK  18 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_4  and  C7_10 
+REMARK    2  A    between atoms: C5_6  and  C6_7 
+REMARK       I    between atoms: C6_7  and  N2_9 
+REMARK    3  A    between atoms: C8_11  and  O14_44 
+REMARK    4  A    between atoms: C9_12  and  O13_43 
+REMARK    5  A    between atoms: C10_13  and  C11_15 
+REMARK    6  A    between atoms: C11_15  and  O3_16 
+REMARK    7  A    between atoms: O3_16  and  P1_17 
+REMARK    8  A    between atoms: P1_17  and  O5_19 
+REMARK    9  A    between atoms: P1_17  and  O6_20 
+REMARK   10  A    between atoms: O6_20  and  P2_21 
+REMARK   11  A    between atoms: P2_21  and  O8_23 
+REMARK   12  A    between atoms: P2_21  and  O9_24 
+REMARK   13  A    between atoms: O9_24  and  C12_25 
+REMARK   14  A    between atoms: C12_25  and  C13_26 
+REMARK   15  A    between atoms: C14_27  and  O12_42 
+REMARK   16  A    between atoms: C15_28  and  O11_41 
+REMARK   17  A    between atoms: C16_29  and  N3_31 
+REMARK   18  A    between atoms: C19_35  and  N7_40 
+ROOT
+HETATM    1  O6  UNL     1      12.067  -3.138 -11.437  1.00  0.00    -0.195 OA
+ENDROOT
+BRANCH   1   2
+HETATM    2  P1  UNL     1      13.478  -3.766 -10.720  1.00  0.00     0.401 P 
+HETATM    3  O4  UNL     1      14.325  -2.623 -10.202  1.00  0.00    -0.631 OA
+BRANCH   2   4
+HETATM    4  O3  UNL     1      14.333  -4.610 -11.932  1.00  0.00    -0.294 OA
+BRANCH   4   5
+HETATM    5  C11 UNL     1      14.378  -3.815 -13.095  1.00  0.00     0.215 C 
+BRANCH   5   6
+HETATM    6  C10 UNL     1      15.837  -3.625 -13.520  1.00  0.00     0.180 C 
+HETATM    7  C9  UNL     1      16.443  -4.912 -14.085  1.00  0.00     0.182 C 
+HETATM    8  C8  UNL     1      17.912  -4.756 -13.764  1.00  0.00     0.198 C 
+HETATM    9  C7  UNL     1      17.901  -3.809 -12.554  1.00  0.00     0.259 C 
+HETATM   10  O2  UNL     1      16.613  -3.233 -12.410  1.00  0.00    -0.353 OA
+BRANCH   7  11
+HETATM   11  O13 UNL     1      16.185  -5.111 -15.456  1.00  0.00    -0.390 OA
+HETATM   12  H28 UNL     1      16.910  -4.685 -15.984  1.00  0.00     0.210 HD
+ENDBRANCH   7  11
+BRANCH   8  13
+HETATM   13  O14 UNL     1      18.646  -4.214 -14.839  1.00  0.00    -0.388 OA
+HETATM   14  H29 UNL     1      18.736  -4.912 -15.540  1.00  0.00     0.210 HD
+ENDBRANCH   8  13
+BRANCH   9  15
+HETATM   15  N1  UNL     1      18.272  -4.535 -11.331  1.00  0.00    -0.337 N 
+HETATM   16  C3  UNL     1      19.511  -5.261 -11.255  1.00  0.00     0.089 C 
+HETATM   17  C2  UNL     1      19.863  -5.890 -10.136  1.00  0.00    -0.005 C 
+HETATM   18  C1  UNL     1      18.971  -5.923  -8.927  1.00  0.00     0.074 C 
+HETATM   19  C5  UNL     1      17.795  -4.967  -8.990  1.00  0.00     0.028 C 
+HETATM   20  C4  UNL     1      17.477  -4.356 -10.145  1.00  0.00     0.106 C 
+BRANCH  19  21
+HETATM   21  C6  UNL     1      16.972  -4.735  -7.772  1.00  0.00     0.247 C 
+HETATM   22  O1  UNL     1      17.421  -5.052  -6.639  1.00  0.00    -0.268 OA
+HETATM   23  N2  UNL     1      15.664  -4.163  -7.858  1.00  0.00    -0.366 N 
+HETATM   24  H6  UNL     1      15.259  -3.834  -8.762  1.00  0.00     0.159 HD
+HETATM   25  H7  UNL     1      15.095  -4.037  -6.992  1.00  0.00     0.159 HD
+ENDBRANCH  19  21
+ENDBRANCH   9  15
+ENDBRANCH   5   6
+ENDBRANCH   4   5
+ENDBRANCH   2   4
+BRANCH   2  26
+HETATM   26  O5  UNL     1      13.092  -4.829  -9.454  1.00  0.00    -0.307 OA
+HETATM   27  H14 UNL     1      12.148  -4.633  -9.226  1.00  0.00     0.222 HD
+ENDBRANCH   2  26
+ENDBRANCH   1   2
+BRANCH   1  28
+HETATM   28  P2  UNL     1      11.340  -2.072 -10.329  1.00  0.00     0.401 P 
+HETATM   29  O7  UNL     1      11.662  -2.509  -8.918  1.00  0.00    -0.631 OA
+BRANCH  28  30
+HETATM   30  O8  UNL     1      11.888  -0.483 -10.562  1.00  0.00    -0.307 OA
+HETATM   31  H15 UNL     1      11.762  -0.310 -11.528  1.00  0.00     0.222 HD
+ENDBRANCH  28  30
+BRANCH  28  32
+HETATM   32  O9  UNL     1       9.650  -2.148 -10.538  1.00  0.00    -0.294 OA
+BRANCH  32  33
+HETATM   33  C12 UNL     1       9.296  -3.474 -10.856  1.00  0.00     0.215 C 
+BRANCH  33  34
+HETATM   34  C13 UNL     1       8.568  -4.097  -9.661  1.00  0.00     0.180 C 
+HETATM   35  C14 UNL     1       9.358  -5.240  -9.041  1.00  0.00     0.182 C 
+HETATM   36  C15 UNL     1       8.268  -6.095  -8.426  1.00  0.00     0.198 C 
+HETATM   37  C16 UNL     1       7.004  -5.674  -9.197  1.00  0.00     0.262 C 
+HETATM   38  O10 UNL     1       7.319  -4.607 -10.066  1.00  0.00    -0.353 OA
+BRANCH  35  39
+HETATM   39  O12 UNL     1      10.274  -4.761  -8.089  1.00  0.00    -0.390 OA
+HETATM   40  H27 UNL     1      10.721  -3.976  -8.502  1.00  0.00     0.210 HD
+ENDBRANCH  35  39
+BRANCH  36  41
+HETATM   41  O11 UNL     1       8.122  -5.870  -7.042  1.00  0.00    -0.388 OA
+HETATM   42  H26 UNL     1       8.815  -6.403  -6.568  1.00  0.00     0.210 HD
+ENDBRANCH  36  41
+BRANCH  37  43
+HETATM   43  N3  UNL     1       6.472  -6.795  -9.973  1.00  0.00    -0.294 N 
+HETATM   44  C17 UNL     1       5.073  -7.099 -10.154  1.00  0.00     0.214 A 
+HETATM   45  N4  UNL     1       4.813  -8.340 -10.473  1.00  0.00    -0.236 NA
+HETATM   46  C18 UNL     1       6.076  -8.988 -10.519  1.00  0.00     0.149 A 
+HETATM   47  C19 UNL     1       6.372 -10.282 -10.638  1.00  0.00     0.155 A 
+HETATM   48  C21 UNL     1       7.087  -8.049 -10.198  1.00  0.00     0.167 A 
+HETATM   49  N5  UNL     1       7.757 -10.665 -10.472  1.00  0.00    -0.222 NA
+HETATM   50  C20 UNL     1       8.677  -9.777 -10.168  1.00  0.00     0.237 A 
+HETATM   51  N6  UNL     1       8.323  -8.386  -9.985  1.00  0.00    -0.222 NA
+BRANCH  47  52
+HETATM   52  N7  UNL     1       5.368 -11.267 -10.882  1.00  0.00    -0.382 N 
+HETATM   53  H24 UNL     1       4.439 -10.985 -11.265  1.00  0.00     0.157 HD
+HETATM   54  H25 UNL     1       5.537 -12.275 -10.663  1.00  0.00     0.157 HD
+ENDBRANCH  47  52
+ENDBRANCH  37  43
+ENDBRANCH  33  34
+ENDBRANCH  32  33
+ENDBRANCH  28  32
+ENDBRANCH   1  28
+TORSDOF 18
+ENDMDL

@@ -1,0 +1,207 @@
+MODEL 1
+REMARK VINA RESULT:    -5.922      0.000      0.000
+REMARK INTER + INTRA:          -5.922
+REMARK INTER:                  -5.922
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+ROOT
+HETATM    1  C1  UNL     1     -12.927  -1.421  11.746  1.00  0.00     0.134 A 
+HETATM    2  C2  UNL     1     -13.255  -1.712  10.312  1.00  0.00     0.211 A 
+HETATM    3  O1  UNL     1     -13.275  -0.764   9.479  1.00  0.00    -0.216 OA
+HETATM    4  C3  UNL     1     -13.592  -3.074   9.870  1.00  0.00     0.239 A 
+HETATM    5  O2  UNL     1     -13.872  -3.293   8.661  1.00  0.00    -0.285 OA
+HETATM    6  O3  UNL     1     -13.606  -4.125  10.782  1.00  0.00     0.000 OA
+HETATM    7  C4  UNL     1     -14.184  -1.214  12.529  1.00  0.00     0.293 A 
+HETATM    8  O4  UNL     1     -14.718  -2.178  13.138  1.00  0.00    -0.188 OA
+HETATM    9  O5  UNL     1     -14.792   0.034  12.549  1.00  0.00    -0.188 OA
+HETATM   10 NA1  UNL     1     -13.606  -2.159  11.156  1.00  0.00     0.000 Na
+HETATM   11  H3  UNL     1     -13.839  -5.066  10.488  1.00  0.00     0.000 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -5.798      4.874      5.688
+REMARK INTER + INTRA:          -5.798
+REMARK INTER:                  -5.798
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+ROOT
+HETATM    1  C1  UNL     1     -15.863  -0.839   7.499  1.00  0.00     0.134 A 
+HETATM    2  C2  UNL     1     -15.336   0.474   7.003  1.00  0.00     0.211 A 
+HETATM    3  O1  UNL     1     -14.608   1.172   7.760  1.00  0.00    -0.216 OA
+HETATM    4  C3  UNL     1     -15.689   0.979   5.667  1.00  0.00     0.239 A 
+HETATM    5  O2  UNL     1     -15.241   2.090   5.274  1.00  0.00    -0.285 OA
+HETATM    6  O3  UNL     1     -16.518   0.237   4.831  1.00  0.00     0.000 OA
+HETATM    7  C4  UNL     1     -17.229  -0.659   8.080  1.00  0.00     0.293 A 
+HETATM    8  O4  UNL     1     -18.250  -0.838   7.365  1.00  0.00    -0.188 OA
+HETATM    9  O5  UNL     1     -17.375  -0.249   9.398  1.00  0.00    -0.188 OA
+HETATM   10 NA1  UNL     1     -16.222   0.017   6.799  1.00  0.00     0.000 Na
+HETATM   11  H3  UNL     1     -16.767   0.577   3.911  1.00  0.00     0.000 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -5.768      1.822      2.745
+REMARK INTER + INTRA:          -5.768
+REMARK INTER:                  -5.768
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+ROOT
+HETATM    1  C1  UNL     1     -13.712  -2.451  12.508  1.00  0.00     0.134 A 
+HETATM    2  C2  UNL     1     -13.530  -2.810  11.064  1.00  0.00     0.211 A 
+HETATM    3  O1  UNL     1     -13.927  -3.935  10.653  1.00  0.00    -0.216 OA
+HETATM    4  C3  UNL     1     -12.861  -1.891  10.130  1.00  0.00     0.239 A 
+HETATM    5  O2  UNL     1     -12.712  -2.217   8.922  1.00  0.00    -0.285 OA
+HETATM    6  O3  UNL     1     -12.388  -0.660  10.574  1.00  0.00     0.000 OA
+HETATM    7  C4  UNL     1     -12.477  -2.788  13.281  1.00  0.00     0.293 A 
+HETATM    8  O4  UNL     1     -11.588  -1.915  13.466  1.00  0.00    -0.188 OA
+HETATM    9  O5  UNL     1     -12.285  -4.077  13.758  1.00  0.00    -0.188 OA
+HETATM   10 NA1  UNL     1     -12.936  -2.244  11.666  1.00  0.00     0.000 Na
+HETATM   11  H3  UNL     1     -11.925  -0.021   9.940  1.00  0.00     0.000 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -5.745      1.644      2.085
+REMARK INTER + INTRA:          -5.745
+REMARK INTER:                  -5.745
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+ROOT
+HETATM    1  C1  UNL     1     -12.903  -1.041  12.081  1.00  0.00     0.134 A 
+HETATM    2  C2  UNL     1     -12.406  -2.312  11.462  1.00  0.00     0.211 A 
+HETATM    3  O1  UNL     1     -12.055  -2.312  10.250  1.00  0.00    -0.216 OA
+HETATM    4  C3  UNL     1     -12.362  -3.566  12.231  1.00  0.00     0.239 A 
+HETATM    5  O2  UNL     1     -11.949  -4.625  11.687  1.00  0.00    -0.285 OA
+HETATM    6  O3  UNL     1     -12.777  -3.590  13.559  1.00  0.00     0.000 OA
+HETATM    7  C4  UNL     1     -14.395  -0.978  12.003  1.00  0.00     0.293 A 
+HETATM    8  O4  UNL     1     -15.098  -1.391  12.963  1.00  0.00    -0.188 OA
+HETATM    9  O5  UNL     1     -15.011  -0.507  10.852  1.00  0.00    -0.188 OA
+HETATM   10 NA1  UNL     1     -13.115  -2.180  12.180  1.00  0.00     0.000 Na
+HETATM   11  H3  UNL     1     -12.752  -4.448  14.096  1.00  0.00     0.000 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -5.682      1.408      3.645
+REMARK INTER + INTRA:          -5.682
+REMARK INTER:                  -5.682
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+ROOT
+HETATM    1  C1  UNL     1     -12.010  -2.302  10.360  1.00  0.00     0.134 A 
+HETATM    2  C2  UNL     1     -12.392  -2.797  11.722  1.00  0.00     0.211 A 
+HETATM    3  O1  UNL     1     -12.556  -4.034  11.906  1.00  0.00    -0.216 OA
+HETATM    4  C3  UNL     1     -12.618  -1.861  12.835  1.00  0.00     0.239 A 
+HETATM    5  O2  UNL     1     -12.947  -2.300  13.970  1.00  0.00    -0.285 OA
+HETATM    6  O3  UNL     1     -12.474  -0.491  12.642  1.00  0.00     0.000 OA
+HETATM    7  C4  UNL     1     -13.232  -1.906   9.595  1.00  0.00     0.293 A 
+HETATM    8  O4  UNL     1     -13.630  -0.711   9.610  1.00  0.00    -0.188 OA
+HETATM    9  O5  UNL     1     -13.959  -2.865   8.902  1.00  0.00    -0.188 OA
+HETATM   10 NA1  UNL     1     -12.646  -1.927  11.258  1.00  0.00     0.000 Na
+HETATM   11  H3  UNL     1     -12.629   0.161  13.401  1.00  0.00     0.000 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -5.619      1.631      2.894
+REMARK INTER + INTRA:          -5.619
+REMARK INTER:                  -5.619
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+ROOT
+HETATM    1  C1  UNL     1     -12.625  -1.335  12.755  1.00  0.00     0.134 A 
+HETATM    2  C2  UNL     1     -13.909  -1.114  12.013  1.00  0.00     0.211 A 
+HETATM    3  O1  UNL     1     -14.998  -1.124  12.648  1.00  0.00    -0.216 OA
+HETATM    4  C3  UNL     1     -13.921  -0.929  10.553  1.00  0.00     0.239 A 
+HETATM    5  O2  UNL     1     -15.013  -0.754   9.949  1.00  0.00    -0.285 OA
+HETATM    6  O3  UNL     1     -12.731  -0.949   9.832  1.00  0.00     0.000 OA
+HETATM    7  C4  UNL     1     -12.246  -2.780  12.709  1.00  0.00     0.293 A 
+HETATM    8  O4  UNL     1     -11.472  -3.204  11.809  1.00  0.00    -0.188 OA
+HETATM    9  O5  UNL     1     -12.782  -3.669  13.630  1.00  0.00    -0.188 OA
+HETATM   10 NA1  UNL     1     -13.058  -1.579  11.703  1.00  0.00     0.000 Na
+HETATM   11  H3  UNL     1     -12.729  -0.824   8.827  1.00  0.00     0.000 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -5.413      1.791      3.034
+REMARK INTER + INTRA:          -5.413
+REMARK INTER:                  -5.413
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+ROOT
+HETATM    1  C1  UNL     1     -13.147  -2.914  11.600  1.00  0.00     0.134 A 
+HETATM    2  C2  UNL     1     -13.694  -1.529  11.437  1.00  0.00     0.211 A 
+HETATM    3  O1  UNL     1     -13.131  -0.732  10.637  1.00  0.00    -0.216 OA
+HETATM    4  C3  UNL     1     -14.851  -1.071  12.223  1.00  0.00     0.239 A 
+HETATM    5  O2  UNL     1     -15.290   0.101  12.075  1.00  0.00    -0.285 OA
+HETATM    6  O3  UNL     1     -15.465  -1.926  13.133  1.00  0.00     0.000 OA
+HETATM    7  C4  UNL     1     -12.201  -2.961  12.757  1.00  0.00     0.293 A 
+HETATM    8  O4  UNL     1     -12.615  -3.292  13.900  1.00  0.00    -0.188 OA
+HETATM    9  O5  UNL     1     -10.873  -2.594  12.586  1.00  0.00    -0.188 OA
+HETATM   10 NA1  UNL     1     -13.671  -2.119  12.266  1.00  0.00     0.000 Na
+HETATM   11  H3  UNL     1     -16.260  -1.620  13.680  1.00  0.00     0.000 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -5.358      3.607      4.784
+REMARK INTER + INTRA:          -5.358
+REMARK INTER:                  -5.358
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+ROOT
+HETATM    1  C1  UNL     1     -15.960   0.319   8.025  1.00  0.00     0.134 A 
+HETATM    2  C2  UNL     1     -14.938  -0.719   8.377  1.00  0.00     0.211 A 
+HETATM    3  O1  UNL     1     -13.824  -0.356   8.843  1.00  0.00    -0.216 OA
+HETATM    4  C3  UNL     1     -15.197  -2.150   8.148  1.00  0.00     0.239 A 
+HETATM    5  O2  UNL     1     -14.320  -3.005   8.443  1.00  0.00    -0.285 OA
+HETATM    6  O3  UNL     1     -16.409  -2.566   7.603  1.00  0.00     0.000 OA
+HETATM    7  C4  UNL     1     -15.855   0.675   6.577  1.00  0.00     0.293 A 
+HETATM    8  O4  UNL     1     -16.572   0.085   5.726  1.00  0.00    -0.188 OA
+HETATM    9  O5  UNL     1     -14.933   1.626   6.160  1.00  0.00    -0.188 OA
+HETATM   10 NA1  UNL     1     -15.628  -0.723   7.629  1.00  0.00     0.000 Na
+HETATM   11  H3  UNL     1     -16.596  -3.547   7.440  1.00  0.00     0.000 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -5.314      3.400      4.070
+REMARK INTER + INTRA:          -5.314
+REMARK INTER:                  -5.314
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+ROOT
+HETATM    1  C1  UNL     1     -16.037  -0.166   7.717  1.00  0.00     0.134 A 
+HETATM    2  C2  UNL     1     -15.325  -1.485   7.707  1.00  0.00     0.211 A 
+HETATM    3  O1  UNL     1     -15.524  -2.287   6.755  1.00  0.00    -0.216 OA
+HETATM    4  C3  UNL     1     -14.430  -1.874   8.809  1.00  0.00     0.239 A 
+HETATM    5  O2  UNL     1     -13.848  -2.991   8.783  1.00  0.00    -0.285 OA
+HETATM    6  O3  UNL     1     -14.223  -1.014   9.883  1.00  0.00     0.000 OA
+HETATM    7  C4  UNL     1     -17.296  -0.267   8.518  1.00  0.00     0.293 A 
+HETATM    8  O4  UNL     1     -17.296   0.041   9.739  1.00  0.00    -0.188 OA
+HETATM    9  O5  UNL     1     -18.458  -0.745   7.928  1.00  0.00    -0.188 OA
+HETATM   10 NA1  UNL     1     -15.666  -0.943   8.498  1.00  0.00     0.000 Na
+HETATM   11  H3  UNL     1     -13.611  -1.274  10.647  1.00  0.00     0.000 HD
+ENDROOT
+TORSDOF 0
+ENDMDL

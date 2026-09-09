@@ -14,3 +14,8 @@ hsMDH2/T61/Data/colab_1/part_1/.DS_Store
 hsMDH2/T61/Data/colab_1/part_1/biochem/.DS_Store
 hsMDH2/Y32/.DS_Store
 .DS_Store
+*.DS_Store
+
+# macOS AppleDouble metadata sidecars (regenerate on this drive; never commit)
+._*
+Thumbs.db

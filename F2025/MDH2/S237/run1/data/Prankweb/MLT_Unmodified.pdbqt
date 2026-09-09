@@ -1,0 +1,378 @@
+MODEL 1
+REMARK VINA RESULT:    -5.067      0.000      0.000
+REMARK INTER + INTRA:          -6.800
+REMARK INTER:                  -6.400
+REMARK INTRA:                  -0.400
+REMARK UNBOUND:                -0.400
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2 
+REMARK    2  A    between atoms: C1_1  and  C4_7 
+REMARK    3  A    between atoms: C2_2  and  C3_3 
+REMARK    4  A    between atoms: C2_2  and  O3_6 
+REMARK    5  A    between atoms: C3_3  and  O2_5 
+REMARK    6  A    between atoms: C4_7  and  O5_9 
+ROOT
+HETATM    1  C2  UNL     1      -5.009 -15.600  -0.338  1.00  0.00     0.225 C 
+ENDROOT
+BRANCH   1   2
+HETATM    2  C1  UNL     1      -5.786 -16.179   0.859  1.00  0.00     0.152 C 
+BRANCH   2   3
+HETATM    3  C4  UNL     1      -6.184 -17.604   0.619  1.00  0.00     0.142 C 
+HETATM    4  O4  UNL     1      -7.399 -17.908   0.491  1.00  0.00    -0.650 OA
+BRANCH   3   5
+HETATM    5  O5  UNL     1      -5.210 -18.596   0.573  1.00  0.00    -0.776 OA
+HETATM    6  H6  UNL     1      -5.086 -19.238   1.347  1.00  0.00     0.167 HD
+ENDBRANCH   3   5
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   7
+HETATM    7  C3  UNL     1      -5.800 -15.700  -1.616  1.00  0.00     0.170 C 
+HETATM    8  O1  UNL     1      -5.361 -16.388  -2.576  1.00  0.00    -0.648 OA
+BRANCH   7   9
+HETATM    9  O2  UNL     1      -7.013 -15.030  -1.742  1.00  0.00    -0.775 OA
+HETATM   10  H4  UNL     1      -7.244 -14.256  -1.129  1.00  0.00     0.167 HD
+ENDBRANCH   7   9
+ENDBRANCH   1   7
+BRANCH   1  11
+HETATM   11  O3  UNL     1      -3.771 -16.247  -0.485  1.00  0.00    -0.384 OA
+HETATM   12  H5  UNL     1      -3.077 -15.675  -0.062  1.00  0.00     0.210 HD
+ENDBRANCH   1  11
+TORSDOF 6
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -5.062      0.889      3.341
+REMARK INTER + INTRA:          -6.794
+REMARK INTER:                  -6.383
+REMARK INTRA:                  -0.411
+REMARK UNBOUND:                -0.400
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2 
+REMARK    2  A    between atoms: C1_1  and  C4_7 
+REMARK    3  A    between atoms: C2_2  and  C3_3 
+REMARK    4  A    between atoms: C2_2  and  O3_6 
+REMARK    5  A    between atoms: C3_3  and  O2_5 
+REMARK    6  A    between atoms: C4_7  and  O5_9 
+ROOT
+HETATM    1  C2  UNL     1      -5.672 -16.323   0.885  1.00  0.00     0.225 C 
+ENDROOT
+BRANCH   1   2
+HETATM    2  C1  UNL     1      -4.887 -15.794  -0.329  1.00  0.00     0.152 C 
+BRANCH   2   3
+HETATM    3  C4  UNL     1      -5.720 -15.817  -1.575  1.00  0.00     0.142 C 
+HETATM    4  O4  UNL     1      -5.356 -16.503  -2.566  1.00  0.00    -0.650 OA
+BRANCH   3   5
+HETATM    5  O5  UNL     1      -6.878 -15.049  -1.647  1.00  0.00    -0.776 OA
+HETATM    6  H6  UNL     1      -7.362 -14.759  -0.805  1.00  0.00     0.167 HD
+ENDBRANCH   3   5
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   7
+HETATM    7  C3  UNL     1      -6.133 -17.741   0.674  1.00  0.00     0.170 C 
+HETATM    8  O1  UNL     1      -5.291 -18.677   0.622  1.00  0.00    -0.648 OA
+BRANCH   7   9
+HETATM    9  O2  UNL     1      -7.489 -18.021   0.530  1.00  0.00    -0.775 OA
+HETATM   10  H4  UNL     1      -8.131 -17.894   1.304  1.00  0.00     0.167 HD
+ENDBRANCH   7   9
+ENDBRANCH   1   7
+BRANCH   1  11
+HETATM   11  O3  UNL     1      -6.772 -15.495   1.164  1.00  0.00    -0.384 OA
+HETATM   12  H5  UNL     1      -7.531 -15.797   0.598  1.00  0.00     0.210 HD
+ENDBRANCH   1  11
+TORSDOF 6
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -5.059      1.422      2.024
+REMARK INTER + INTRA:          -6.790
+REMARK INTER:                  -6.365
+REMARK INTRA:                  -0.425
+REMARK UNBOUND:                -0.400
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2 
+REMARK    2  A    between atoms: C1_1  and  C4_7 
+REMARK    3  A    between atoms: C2_2  and  C3_3 
+REMARK    4  A    between atoms: C2_2  and  O3_6 
+REMARK    5  A    between atoms: C3_3  and  O2_5 
+REMARK    6  A    between atoms: C4_7  and  O5_9 
+ROOT
+HETATM    1  C2  UNL     1      -4.984 -15.627  -0.899  1.00  0.00     0.225 C 
+ENDROOT
+BRANCH   1   2
+HETATM    2  C1  UNL     1      -4.965 -15.582   0.640  1.00  0.00     0.152 C 
+BRANCH   2   3
+HETATM    3  C4  UNL     1      -4.188 -16.727   1.214  1.00  0.00     0.142 C 
+HETATM    4  O4  UNL     1      -4.748 -17.838   1.405  1.00  0.00    -0.650 OA
+BRANCH   3   5
+HETATM    5  O5  UNL     1      -2.855 -16.549   1.571  1.00  0.00    -0.776 OA
+HETATM    6  H6  UNL     1      -2.605 -15.998   2.384  1.00  0.00     0.167 HD
+ENDBRANCH   3   5
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   7
+HETATM    7  C3  UNL     1      -6.390 -15.689  -1.436  1.00  0.00     0.170 C 
+HETATM    8  O1  UNL     1      -7.009 -14.626  -1.707  1.00  0.00    -0.648 OA
+BRANCH   7   9
+HETATM    9  O2  UNL     1      -7.010 -16.920  -1.629  1.00  0.00    -0.775 OA
+HETATM   10  H4  UNL     1      -7.163 -17.552  -0.851  1.00  0.00     0.167 HD
+ENDBRANCH   7   9
+ENDBRANCH   1   7
+BRANCH   1  11
+HETATM   11  O3  UNL     1      -4.239 -16.719  -1.372  1.00  0.00    -0.384 OA
+HETATM   12  H5  UNL     1      -4.795 -17.201  -2.040  1.00  0.00     0.210 HD
+ENDBRANCH   1  11
+TORSDOF 6
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -5.024      5.702      6.736
+REMARK INTER + INTRA:          -6.745
+REMARK INTER:                  -6.521
+REMARK INTRA:                  -0.224
+REMARK UNBOUND:                -0.400
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2 
+REMARK    2  A    between atoms: C1_1  and  C4_7 
+REMARK    3  A    between atoms: C2_2  and  C3_3 
+REMARK    4  A    between atoms: C2_2  and  O3_6 
+REMARK    5  A    between atoms: C3_3  and  O2_5 
+REMARK    6  A    between atoms: C4_7  and  O5_9 
+ROOT
+HETATM    1  C2  UNL     1     -10.341 -13.530   2.702  1.00  0.00     0.225 C 
+ENDROOT
+BRANCH   1   2
+HETATM    2  C1  UNL     1     -10.024 -14.967   3.156  1.00  0.00     0.152 C 
+BRANCH   2   3
+HETATM    3  C4  UNL     1      -8.550 -15.235   3.144  1.00  0.00     0.142 C 
+HETATM    4  O4  UNL     1      -8.038 -15.992   4.010  1.00  0.00    -0.650 OA
+BRANCH   3   5
+HETATM    5  O5  UNL     1      -7.742 -14.614   2.196  1.00  0.00    -0.776 OA
+HETATM    6  H6  UNL     1      -7.834 -14.834   1.211  1.00  0.00     0.167 HD
+ENDBRANCH   3   5
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   7
+HETATM    7  C3  UNL     1     -11.556 -12.981   3.402  1.00  0.00     0.170 C 
+HETATM    8  O1  UNL     1     -12.642 -13.619   3.372  1.00  0.00    -0.648 OA
+BRANCH   7   9
+HETATM    9  O2  UNL     1     -11.484 -11.766   4.076  1.00  0.00    -0.775 OA
+HETATM   10  H4  UNL     1     -12.162 -11.033   3.901  1.00  0.00     0.167 HD
+ENDBRANCH   7   9
+ENDBRANCH   1   7
+BRANCH   1  11
+HETATM   11  O3  UNL     1     -10.523 -13.479   1.310  1.00  0.00    -0.384 OA
+HETATM   12  H5  UNL     1     -10.551 -12.522   1.041  1.00  0.00     0.210 HD
+ENDBRANCH   1  11
+TORSDOF 6
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -4.954      2.252      3.144
+REMARK INTER + INTRA:          -6.657
+REMARK INTER:                  -6.245
+REMARK INTRA:                  -0.412
+REMARK UNBOUND:                -0.400
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2 
+REMARK    2  A    between atoms: C1_1  and  C4_7 
+REMARK    3  A    between atoms: C2_2  and  C3_3 
+REMARK    4  A    between atoms: C2_2  and  O3_6 
+REMARK    5  A    between atoms: C3_3  and  O2_5 
+REMARK    6  A    between atoms: C4_7  and  O5_9 
+ROOT
+HETATM    1  C2  UNL     1      -5.680 -15.681  -0.064  1.00  0.00     0.225 C 
+ENDROOT
+BRANCH   1   2
+HETATM    2  C1  UNL     1      -5.756 -14.145  -0.147  1.00  0.00     0.152 C 
+BRANCH   2   3
+HETATM    3  C4  UNL     1      -6.762 -13.592   0.816  1.00  0.00     0.142 C 
+HETATM    4  O4  UNL     1      -7.910 -13.265   0.413  1.00  0.00    -0.650 OA
+BRANCH   3   5
+HETATM    5  O5  UNL     1      -6.413 -13.405   2.150  1.00  0.00    -0.776 OA
+HETATM    6  H6  UNL     1      -5.478 -13.619   2.476  1.00  0.00     0.167 HD
+ENDBRANCH   3   5
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   7
+HETATM    7  C3  UNL     1      -5.918 -16.322  -1.406  1.00  0.00     0.170 C 
+HETATM    8  O1  UNL     1      -5.008 -16.318  -2.277  1.00  0.00    -0.648 OA
+BRANCH   7   9
+HETATM    9  O2  UNL     1      -7.145 -16.916  -1.688  1.00  0.00    -0.775 OA
+HETATM   10  H4  UNL     1      -7.275 -17.464  -2.531  1.00  0.00     0.167 HD
+ENDBRANCH   7   9
+ENDBRANCH   1   7
+BRANCH   1  11
+HETATM   11  O3  UNL     1      -6.601 -16.172   0.875  1.00  0.00    -0.384 OA
+HETATM   12  H5  UNL     1      -6.159 -16.906   1.379  1.00  0.00     0.210 HD
+ENDBRANCH   1  11
+TORSDOF 6
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -4.921      1.239      1.842
+REMARK INTER + INTRA:          -6.616
+REMARK INTER:                  -6.040
+REMARK INTRA:                  -0.576
+REMARK UNBOUND:                -0.400
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2 
+REMARK    2  A    between atoms: C1_1  and  C4_7 
+REMARK    3  A    between atoms: C2_2  and  C3_3 
+REMARK    4  A    between atoms: C2_2  and  O3_6 
+REMARK    5  A    between atoms: C3_3  and  O2_5 
+REMARK    6  A    between atoms: C4_7  and  O5_9 
+ROOT
+HETATM    1  C2  UNL     1      -4.623 -15.562  -0.004  1.00  0.00     0.225 C 
+ENDROOT
+BRANCH   1   2
+HETATM    2  C1  UNL     1      -5.129 -16.471   1.131  1.00  0.00     0.152 C 
+BRANCH   2   3
+HETATM    3  C4  UNL     1      -5.771 -17.715   0.595  1.00  0.00     0.142 C 
+HETATM    4  O4  UNL     1      -5.185 -18.824   0.702  1.00  0.00    -0.650 OA
+BRANCH   3   5
+HETATM    5  O5  UNL     1      -6.999 -17.635  -0.053  1.00  0.00    -0.776 OA
+HETATM    6  H6  UNL     1      -7.156 -18.120  -0.929  1.00  0.00     0.167 HD
+ENDBRANCH   3   5
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   7
+HETATM    7  C3  UNL     1      -5.629 -14.498  -0.355  1.00  0.00     0.170 C 
+HETATM    8  O1  UNL     1      -6.573 -14.759  -1.148  1.00  0.00    -0.648 OA
+BRANCH   7   9
+HETATM    9  O2  UNL     1      -5.516 -13.222   0.190  1.00  0.00    -0.775 OA
+HETATM   10  H4  UNL     1      -4.789 -13.007   0.862  1.00  0.00     0.167 HD
+ENDBRANCH   7   9
+ENDBRANCH   1   7
+BRANCH   1  11
+HETATM   11  O3  UNL     1      -4.308 -16.321  -1.143  1.00  0.00    -0.384 OA
+HETATM   12  H5  UNL     1      -5.111 -16.339  -1.728  1.00  0.00     0.210 HD
+ENDBRANCH   1  11
+TORSDOF 6
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -4.838      2.087      3.403
+REMARK INTER + INTRA:          -6.510
+REMARK INTER:                  -5.907
+REMARK INTRA:                  -0.603
+REMARK UNBOUND:                -0.400
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2 
+REMARK    2  A    between atoms: C1_1  and  C4_7 
+REMARK    3  A    between atoms: C2_2  and  C3_3 
+REMARK    4  A    between atoms: C2_2  and  O3_6 
+REMARK    5  A    between atoms: C3_3  and  O2_5 
+REMARK    6  A    between atoms: C4_7  and  O5_9 
+ROOT
+HETATM    1  C2  UNL     1      -6.033 -14.177  -0.094  1.00  0.00     0.225 C 
+ENDROOT
+BRANCH   1   2
+HETATM    2  C1  UNL     1      -5.080 -15.316  -0.500  1.00  0.00     0.152 C 
+BRANCH   2   3
+HETATM    3  C4  UNL     1      -5.738 -16.272  -1.448  1.00  0.00     0.142 C 
+HETATM    4  O4  UNL     1      -5.362 -16.333  -2.648  1.00  0.00    -0.650 OA
+BRANCH   3   5
+HETATM    5  O5  UNL     1      -6.793 -17.066  -1.008  1.00  0.00    -0.776 OA
+HETATM    6  H6  UNL     1      -6.659 -18.055  -0.829  1.00  0.00     0.167 HD
+ENDBRANCH   3   5
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   7
+HETATM    7  C3  UNL     1      -6.543 -14.352   1.312  1.00  0.00     0.170 C 
+HETATM    8  O1  UNL     1      -7.108 -15.428   1.647  1.00  0.00    -0.648 OA
+BRANCH   7   9
+HETATM    9  O2  UNL     1      -6.399 -13.326   2.241  1.00  0.00    -0.775 OA
+HETATM   10  H4  UNL     1      -7.210 -12.850   2.619  1.00  0.00     0.167 HD
+ENDBRANCH   7   9
+ENDBRANCH   1   7
+BRANCH   1  11
+HETATM   11  O3  UNL     1      -7.111 -14.089  -0.991  1.00  0.00    -0.384 OA
+HETATM   12  H5  UNL     1      -7.921 -14.431  -0.527  1.00  0.00     0.210 HD
+ENDBRANCH   1  11
+TORSDOF 6
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -4.803      1.858      3.261
+REMARK INTER + INTRA:          -6.467
+REMARK INTER:                  -6.322
+REMARK INTRA:                  -0.145
+REMARK UNBOUND:                -0.400
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2 
+REMARK    2  A    between atoms: C1_1  and  C4_7 
+REMARK    3  A    between atoms: C2_2  and  C3_3 
+REMARK    4  A    between atoms: C2_2  and  O3_6 
+REMARK    5  A    between atoms: C3_3  and  O2_5 
+REMARK    6  A    between atoms: C4_7  and  O5_9 
+ROOT
+HETATM    1  C2  UNL     1      -5.651 -15.274   0.871  1.00  0.00     0.225 C 
+ENDROOT
+BRANCH   1   2
+HETATM    2  C1  UNL     1      -5.976 -14.961  -0.601  1.00  0.00     0.152 C 
+BRANCH   2   3
+HETATM    3  C4  UNL     1      -5.901 -16.190  -1.454  1.00  0.00     0.142 C 
+HETATM    4  O4  UNL     1      -6.952 -16.809  -1.765  1.00  0.00    -0.650 OA
+BRANCH   3   5
+HETATM    5  O5  UNL     1      -4.662 -16.667  -1.872  1.00  0.00    -0.776 OA
+HETATM    6  H6  UNL     1      -4.549 -17.631  -2.165  1.00  0.00     0.167 HD
+ENDBRANCH   3   5
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   7
+HETATM    7  C3  UNL     1      -6.810 -15.936   1.569  1.00  0.00     0.170 C 
+HETATM    8  O1  UNL     1      -7.534 -15.271   2.357  1.00  0.00    -0.648 OA
+BRANCH   7   9
+HETATM    9  O2  UNL     1      -7.080 -17.284   1.349  1.00  0.00    -0.775 OA
+HETATM   10  H4  UNL     1      -7.383 -17.611   0.439  1.00  0.00     0.167 HD
+ENDBRANCH   7   9
+ENDBRANCH   1   7
+BRANCH   1  11
+HETATM   11  O3  UNL     1      -5.281 -14.105   1.556  1.00  0.00    -0.384 OA
+HETATM   12  H5  UNL     1      -5.567 -14.203   2.503  1.00  0.00     0.210 HD
+ENDBRANCH   1  11
+TORSDOF 6
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -4.687      1.718      2.562
+REMARK INTER + INTRA:          -6.320
+REMARK INTER:                  -5.830
+REMARK INTRA:                  -0.490
+REMARK UNBOUND:                -0.400
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2 
+REMARK    2  A    between atoms: C1_1  and  C4_7 
+REMARK    3  A    between atoms: C2_2  and  C3_3 
+REMARK    4  A    between atoms: C2_2  and  O3_6 
+REMARK    5  A    between atoms: C3_3  and  O2_5 
+REMARK    6  A    between atoms: C4_7  and  O5_9 
+ROOT
+HETATM    1  C2  UNL     1      -5.491 -17.193   0.220  1.00  0.00     0.225 C 
+ENDROOT
+BRANCH   1   2
+HETATM    2  C1  UNL     1      -5.875 -17.492   1.681  1.00  0.00     0.152 C 
+BRANCH   2   3
+HETATM    3  C4  UNL     1      -7.278 -17.060   1.980  1.00  0.00     0.142 C 
+HETATM    4  O4  UNL     1      -8.238 -17.851   1.784  1.00  0.00    -0.650 OA
+BRANCH   3   5
+HETATM    5  O5  UNL     1      -7.522 -15.770   2.439  1.00  0.00    -0.776 OA
+HETATM    6  H6  UNL     1      -7.958 -15.079   1.840  1.00  0.00     0.167 HD
+ENDBRANCH   3   5
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   7
+HETATM    7  C3  UNL     1      -4.712 -15.909   0.101  1.00  0.00     0.170 C 
+HETATM    8  O1  UNL     1      -3.905 -15.748  -0.854  1.00  0.00    -0.648 OA
+BRANCH   7   9
+HETATM    9  O2  UNL     1      -4.875 -14.903   1.048  1.00  0.00    -0.775 OA
+HETATM   10  H4  UNL     1      -4.651 -13.940   0.827  1.00  0.00     0.167 HD
+ENDBRANCH   7   9
+ENDBRANCH   1   7
+BRANCH   1  11
+HETATM   11  O3  UNL     1      -6.635 -17.138  -0.592  1.00  0.00    -0.384 OA
+HETATM   12  H5  UNL     1      -6.338 -16.967  -1.525  1.00  0.00     0.210 HD
+ENDBRANCH   1  11
+TORSDOF 6
+ENDMDL
