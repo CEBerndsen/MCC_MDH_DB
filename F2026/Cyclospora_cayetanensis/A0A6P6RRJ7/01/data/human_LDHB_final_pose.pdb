@@ -1,0 +1,46 @@
+COMPND    purine_a0_f7_a6_f8_a21_f1
+HETATM    1  C1  UNL     1       5.914  29.094   2.279  1.00  0.00           C  
+HETATM    2  N1  UNL     1       5.608  29.158   3.697  1.00  0.00           N  
+HETATM    3  C2  UNL     1       6.500  28.560   4.599  1.00  0.00           C  
+HETATM    4  C3  UNL     1       6.309  28.567   5.941  1.00  0.00           C  
+HETATM    5  C4  UNL     1       5.110  29.173   6.442  1.00  0.00           C  
+HETATM    6  C5  UNL     1       4.547  29.279   7.732  1.00  0.00           C  
+HETATM    7  C6  UNL     1       3.360  29.972   7.591  1.00  0.00           C  
+HETATM    8  N2  UNL     1       3.184  30.264   6.259  1.00  0.00           N  
+HETATM    9  C7  UNL     1       4.242  29.764   5.549  1.00  0.00           C  
+HETATM   10  C8  UNL     1       4.432  29.809   4.119  1.00  0.00           C  
+HETATM   11  O1  UNL     1       3.635  30.361   3.367  1.00  0.00           O  
+HETATM   12  H1  UNL     1       2.393  30.745   5.848  1.00  0.00           H  
+HETATM   13  C9  UNL     1       7.322  27.940   6.728  1.00  0.00           C  
+HETATM   14  N3  UNL     1       7.588  26.646   6.845  1.00  0.00           N  
+HETATM   15  C10 UNL     1       8.631  26.564   7.718  1.00  0.00           C  
+HETATM   16  N4  UNL     1       9.227  25.427   8.158  1.00  0.00           N  
+HETATM   17  C11 UNL     1      10.235  25.691   9.010  1.00  0.00           C  
+HETATM   18  O2  UNL     1      10.862  24.581   9.483  1.00  0.00           O  
+HETATM   19  C12 UNL     1      10.644  26.960   9.406  1.00  0.00           C  
+HETATM   20  N5  UNL     1      10.064  28.110   8.972  1.00  0.00           N  
+HETATM   21  C13 UNL     1       9.050  27.828   8.121  1.00  0.00           C  
+HETATM   22  N6  UNL     1       8.226  28.696   7.457  1.00  0.00           N  
+HETATM   23  C14 UNL     1       8.371  30.131   7.499  1.00  0.00           C  
+HETATM   24  H2  UNL     1      10.350  23.884   9.032  1.00  0.00           H  
+CONECT    1    2
+CONECT    2    3   10
+CONECT    3    4    4
+CONECT    4    5   13
+CONECT    5    6    9    9
+CONECT    6    7    7
+CONECT    7    8
+CONECT    8    9   12
+CONECT    9   10
+CONECT   10   11   11
+CONECT   13   14   14   22
+CONECT   14   15
+CONECT   15   16   21   21
+CONECT   16   17   17
+CONECT   17   18   19
+CONECT   18   24
+CONECT   19   20   20
+CONECT   20   21
+CONECT   21   22
+CONECT   22   23
+END

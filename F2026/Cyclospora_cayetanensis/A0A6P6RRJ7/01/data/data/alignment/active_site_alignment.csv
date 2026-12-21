@@ -1,0 +1,12 @@
+target_residue,role,msa_column,LDHA_HUMAN,LDHA_HUMAN_identical,LDHB_HUMAN,LDHB_HUMAN_identical,LDHC_HUMAN,LDHC_HUMAN_identical
+G16,"G16  Rossmann GxGxxG, NAD+ binding",28,G27,yes,G28,yes,G27,yes
+S17,"S17  Rossmann GxGxxG, NAD+ binding",29,V28,no,V29,no,T28,no
+G18,"G18  Rossmann GxGxxG, NAD+ binding",30,G29,yes,G30,yes,G29,yes
+M19,"M19  Rossmann GxGxxG, NAD+ binding",31,A30,no,Q31,no,A30,no
+I20,"I20  Rossmann GxGxxG, NAD+ binding",32,V31,no,V32,no,V31,no
+G21,"G21  Rossmann GxGxxG, NAD+ binding",33,G32,yes,G33,yes,G32,yes
+R100,Arg100  substrate carboxylate (salt bridge),113,R106,yes,R107,yes,R106,yes
+N132,Asn132  H-bond to substrate C2 oxygen,145,N138,yes,N139,yes,N138,yes
+D160,Asp160  His187 charge relay (canonical LDH Asp),173,D166,yes,D167,yes,D166,yes
+R163,Arg163  substrate carboxylate (salt bridge),176,R169,yes,R170,yes,R169,yes
+H187,His187  general acid/base,200,H193,yes,H194,yes,H193,yes

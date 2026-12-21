@@ -1,0 +1,9 @@
+compound,smiles,parasite_MDH1_GNINA_kcal_mol,human_MDH1_GNINA_kcal_mol,human_MDH2_GNINA_kcal_mol,parasite_pose_score,human_MDH1_pose_score,human_MDH2_pose_score,best_human_minus_parasite_kcal_mol
+BSA_3_NHAc,NS(=O)(=O)c1cccc(NC(C)=O)c1,-6.61715,-5.66507,-5.61003,0.79,0.621,0.521,0.952
+BSA_parent,NS(=O)(=O)c1ccccc1,-5.861,-4.88389,-5.05762,0.806,0.692,0.711,0.803
+BSA_3_NMe2,NS(=O)(=O)c1cccc(N(C)C)c1,-6.21336,-5.13342,-5.42452,0.673,0.509,0.789,0.789
+BSA_3_CONH2,NS(=O)(=O)c1cccc(C(N)=O)c1,-6.71519,-5.56913,-5.94779,0.703,0.468,0.811,0.767
+BSA_3_NHMe,NS(=O)(=O)c1cccc(NC)c1,-6.22154,-5.17192,-5.5088,0.772,0.481,0.697,0.713
+BSA_3_COOH,NS(=O)(=O)c1cccc(C(=O)O)c1,-6.76274,-5.75028,-6.18506,0.531,0.723,0.638,0.578
+BSA_3_NHCHO,NS(=O)(=O)c1cccc(NC=O)c1,-6.39309,-5.52505,-6.00922,0.796,0.548,0.921,0.384
+BSA_3_NHCH2CH2OH,NS(=O)(=O)c1cccc(NCCO)c1,-6.3072,-5.85147,-6.14378,0.615,0.59,0.848,0.163

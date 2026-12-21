@@ -1,0 +1,9 @@
+name,smiles
+BSA_parent,NS(=O)(=O)c1ccccc1
+BSA_3_NHMe,NS(=O)(=O)c1cccc(NC)c1
+BSA_3_NHCHO,NS(=O)(=O)c1cccc(NC=O)c1
+BSA_3_NHAc,NS(=O)(=O)c1cccc(NC(C)=O)c1
+BSA_3_NHCH2CH2OH,NS(=O)(=O)c1cccc(NCCO)c1
+BSA_3_CONH2,NS(=O)(=O)c1cccc(C(N)=O)c1
+BSA_3_COOH,NS(=O)(=O)c1cccc(C(=O)O)c1
+BSA_3_NMe2,NS(=O)(=O)c1cccc(N(C)C)c1

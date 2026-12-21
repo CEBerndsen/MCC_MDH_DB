@@ -1,0 +1,5 @@
+comparison,method,rmsd_angstrom,tm_score,residues_aligned,interpretation
+parasite_vs_LDHA,Chains,2.94,,,Same fold
+parasite_vs_LDHB,Chains,2.82,,,Same fold
+parasite_vs_LDHC,Chains,2.81,,,Same fold
+parasite_vs_LDHD,TM-align,15.25,0.25,195,Different fold

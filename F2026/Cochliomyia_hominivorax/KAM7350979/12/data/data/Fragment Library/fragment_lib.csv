@@ -1,0 +1,20 @@
+name,smiles,,,,,,TEST MOLECULES
+nicotinamide,NC(=O)c1cccnc1,,,,,name,smiles
+benzoic_acid,O=C(O)c1ccccc1,,,,,test1_OH,c1(c(cccc1)O)C(F)(F)F
+indole,c1ccc2[nH]ccc2c1,,,,,test2_C,c1(c(cccc1)OC)C(F)(F)F
+benzimidazole,c1ccc2[nH]cnc2c1,,,,,test3_OH,c1(c(cc(cc1)O)O)C(F)(F)F
+benzenesulfonamide,NS(=O)(=O)c1ccccc1,,,,,test4_ether,c1(c(cc(cc1)OC)O)C(F)(F)F
+thiazole-4-carboxylate,O=C(O)c1cncs1,,,,,test5_ethyl,c1(c(cc(cc1)OCC)O)C(F)(F)F
+oxamate,NC(=O)C(=O)O,,,,,test6_amine,c1(c(cc(cc1)OCCNCC)O)C(F)(F)F
+tetrazole,c1nnn[nH]1,,,,,test7_amine_alc,c1(c(cc(cc1)OCCN(C)CCO)O)C(F)(F)F
+methylphosphonate,CP(=O)(O)O,,,,,test8_fluorine,c1(c(cc(cc1OCF)OCCN(C)CCO)O)C(F)(F)F
+purine,c1cnc2[nH]cnc2n1,,,,,test9_nitrile,c1(c(cc(cc1OCC#N)OCCN(C)CCO)O)C(F)(F)F
+quinoline,c1ccc2ncccc2c1,,,,,test10_alc,c1(c(c(c(cc1OCF)OCCN(C)CCO)O)O)C(F)(F)F
+benzofuran,c1ccc2occc2c1,,,,,test11_fluor_alc,c1(c(c(c(cc1OCF)OCCN(C)CCO)OCF)O)C(F)(F)F
+pyridone,O=c1[nH]cccc1,,,,,,
+phenylurea,NC(=O)Nc1ccccc1,,,,,,
+picolinate,O=C(O)c1ccccn1,,,,,,
+triazole,c1cn[nH]n1,,,,,,
+isoxazole,c1conc1,,,,,,
+iodobenzene,Ic1ccccc1,,,,,,
+trifluoromethylbenzene,FC(F)(F)c1ccccc1,,,,,,

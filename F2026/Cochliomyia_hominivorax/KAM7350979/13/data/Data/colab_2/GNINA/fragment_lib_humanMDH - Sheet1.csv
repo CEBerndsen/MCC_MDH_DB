@@ -1,0 +1,3 @@
+name,smiles,,,,,Best Affinity ,CNN Pose Score,CNN Affinity ,CNN VS Score
+tetrazole final,c1(c(cc(cc1)c1c(C)n(C)c2c1cccc2CC1=CC2=C(N=C1)NC(=O)CC2)O)c1nnn[nH]1,,,,,-8.78,0.4277,6.07,2.5958
+isoxazole final,c1conc1COC,,,,,-2.82,0.7029,2.7,1.898

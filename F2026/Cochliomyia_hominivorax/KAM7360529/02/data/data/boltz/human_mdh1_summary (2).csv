@@ -1,0 +1,2 @@
+job_name,status,confidence_score,complex_plddt,ptm,iptm,ligand_iptm,protein_iptm,affinity_pred_value,affinity_probability_binary,reason
+human_MDH1,ok,0.9178447723388672,0.9403509497642517,0.9704751372337341,0.82781982421875,0.82781982421875,0.0,2.5810904502868652,0.3177363872528076,

@@ -1,0 +1,5 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+carboxylic_acid_derivative,-6.4561,0.7652496696,3.6411743164,2.7864074707,FC(F)(F)c1cccc(C(=O)O)c1
+methyl_derivative,-6.01867,0.797816813,3.4803242683,2.7766611576,FC(F)(F)c1cccc(C)c1
+hydroxymethyl_derivative,-5.99317,0.7639793158,3.4889979362,2.665522337,FC(F)(F)c1cccc(CO)c1
+trifluoromethylbenzene,-5.6269,0.7663769126,3.229985714,2.4753863811,FC(F)(F)c1ccccc1

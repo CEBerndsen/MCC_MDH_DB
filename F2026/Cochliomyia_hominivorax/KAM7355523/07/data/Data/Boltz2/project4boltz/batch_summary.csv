@@ -1,0 +1,6 @@
+job_name,status,confidence_score,complex_plddt,ptm,iptm,ligand_iptm,protein_iptm,affinity_pred_value,affinity_probability_binary,reason
+ACRADG,ok,0.8856613039970398,0.8765745759010315,0.917113184928894,0.9220084547996521,0.9220084547996521,0.0,,,
+MDH1,ok,0.8935351371765137,0.8873800039291382,0.9358556270599365,0.9181556105613708,0.9181556105613708,0.0,,,
+MDH2,ok,0.9082475900650024,0.9305769801139832,0.9566138982772827,0.8189297318458557,0.8189297318458557,0.0,,,
+nan,skipped,,,,,,,,,Job 'nan' has no sequences defined.
+nan,skipped,,,,,,,,,Job 'nan' has no sequences defined.

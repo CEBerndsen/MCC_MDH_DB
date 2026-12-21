@@ -1,0 +1,10 @@
+name,smiles
+test 2-2-1,c1(cc(cc(c1)CC(=O)O)OC(=O)CCC(=O)[O])S(=O)(=O)N
+test 2-2-2,c1(cc(cc(c1)CC(=O)O)OC(=O)CCCC(=O)[O])S(=O)(=O)N
+test 2-2,c1(cc(cc(c1)CC(=O)O)OC(=O)C)S(=O)(=O)N
+bsa 1,c1(cc(cc(c1)CC(=O)O)OC(=O)[C@@H](CC(=O)O)C)S(=O)(=O)N
+bsa 2,c1(cc(cc(c1)CC(=O)O)OC(=O)[C@@H](CC(=O)O)CO)S(=O)(=O)N
+bsa 3,c1(cc(cc(c1)CC(=O)O)OC(=O)[C@H](CO)[C@H](C(=O)O)O)S(=O)(=O)N
+bsa 4,c1(c(c(cc(c1)CC(=O)O)OC(=O)[C@H](CO)CC(=O)O)O)S(=O)(=O)N
+bsa 5,c1(c(c(cc(c1)CC(=O)O)OC(=O)[C@H](CO)CC(=O)O)OC)S(=O)(=O)N
+bsa 6 ,c1(c(c(cc(c1O)CC(=O)O)OC(=O)[C@H](CO)CC(=O)O)O)S(=O)(=O)N

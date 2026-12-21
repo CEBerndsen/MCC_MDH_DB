@@ -1,0 +1,6 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+Test_4_(1_+_rings),-8.11422,0.7543794513,5.5576429367,4.19257164,N(C(=O)Nc1ccc(cc1)C1=C2C(=NC=N1)[C@H](C[C@@H]2C)O)O
+benzenesulfonamide,-5.37488,0.8938017488,3.9533686638,3.5335278511,NS(=O)(=O)c1ccccc1
+test_1_(ph_+_O),-5.3051,0.8147565722,3.8342659473,3.1239933968,N(C(=O)Nc1ccccc1)O
+phenylurea,-5.01972,0.9037493467,3.8773007393,3.5041079521,NC(=O)Nc1ccccc1
+nicotinamide,-4.84731,0.9087982178,3.8572738171,3.5054836273,NC(=O)c1cccnc1

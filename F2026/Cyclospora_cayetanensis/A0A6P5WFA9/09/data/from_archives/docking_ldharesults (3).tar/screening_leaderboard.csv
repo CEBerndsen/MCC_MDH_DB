@@ -1,0 +1,9 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+para_rank6_dihydroquinolinone,-7.26769,0.6341605186,4.9067602158,3.1116735935,NS(=O)(=O)c1ccc(-c2cnc3c(c2)CCC(=O)N3)cc1
+para_rank2_hydroxyoxindole,-7.26446,0.5337775946,4.5755391121,2.4423203468,NS(=O)(=O)c1ccc(cc1)[C@@]1(O)C(=O)NC2=C1C=CC=C2
+para_rank3_methylpyridinone,-7.1217,0.5175500512,4.7109313011,2.4381427765,Cn1cc(-c2ccc(S(N)(=O)=O)cc2)c2cc[nH]c2c1=O
+para_rank4_isoindolinone,-6.89781,0.6286797523,4.8800711632,3.0680019855,CN1Cc2nccc(-c3ccc(S(N)(=O)=O)cc3)c2C1=O
+para_rank1_pyrimidinol,-6.76995,0.6139267683,4.7192397118,2.89726758,CC1CC(O)c2ncnc(-c3ccc(S(N)(=O)=O)cc3)c21
+para_rank5_purinone,-6.67887,0.4908359647,4.9768323898,2.4428083897,Cn1c(-c2ccc(S(N)(=O)=O)cc2)nc2cc[nH]c2c1=O
+parent_benzenesulfonamide,-5.14948,0.688139379,3.4947669506,2.4048867226,NS(=O)(=O)c1ccccc1
+para_chloro,-5.07895,0.7613297105,3.8375098705,2.9216103554,NS(=O)(=O)c1ccc(Cl)cc1

@@ -1,0 +1,5 @@
+protein,pocket_id,enclosure_score,volume_A3,n_basic,n_acidic,net_charge,catalytic_histidine
+parasite_LDH,2,0.970,4708,7,2,5,HIS-176
+human_LDHA,7+11,0.606/0.488,2942+1372,5,5,0,HIS-193
+human_LDHB,4,0.877,4045,4,4,0,HIS-194
+human_LDHC,7,0.870,3842,4,4,0,HIS-193

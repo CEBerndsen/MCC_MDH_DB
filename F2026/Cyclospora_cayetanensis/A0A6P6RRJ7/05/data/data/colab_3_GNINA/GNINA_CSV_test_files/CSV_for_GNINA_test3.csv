@@ -1,0 +1,3 @@
+name,smiles
+benzoic_acid_test1xx,c1(c2c(ncn1)[C@H](C[C@@H]2C)O)c1cc(c(cc1)OC)C(=O)O
+benzoic_acid_test2xx,c1(ccc(cc1)OCCC)C(=O)O

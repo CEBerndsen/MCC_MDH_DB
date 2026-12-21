@@ -1,0 +1,6 @@
+name,smiles
+methoxy,NS(=O)(=O)c1cc(NCC(=O)O)cc(OC)c1
+hydroxyl,NS(=O)(=O)c1cc(NCC(=O)O)cc(O)c1
+ethoxy,NS(=O)(=O)c1cc(NCC(=O)O)cc(OCC)c1
+aminoethoxy,NS(=O)(=O)c1cc(NCC(=O)O)cc(OCCN)c1
+carbamate,NS(=O)(=O)c1cc(NCC(=O)O)cc(OC(N)=O)c1

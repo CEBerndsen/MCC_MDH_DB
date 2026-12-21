@@ -1,0 +1,11 @@
+rank,name,smiles,affinity_kcal_mol,CNNscore,CNNaffinity,CNN_VS,best_CNNaffinity_any_pose,best_CNNscore_any_pose,n_poses,seconds,pose_file
+1,purine_a0_f7_a5_f2,CC1CC(O)c2ncnc(-n3cnc4nc(O)cnc43)c21,-7.53888,0.4554018378,5.4783854485,2.494866848,5.4783854485,0.4554018378,9,35.8,results/round2_human_LDHA/poses/purine_a0_f7_a5_f2_docked.sdf
+2,benzimidazole_a1_f6_a11_f7,O=C(O)CC(CO)Oc1ccc2nc[nH]c2c1,-7.46203,0.8203722835,4.5991139412,3.7729856968,4.5991139412,0.8203722835,9,36.5,results/round2_human_LDHA/poses/benzimidazole_a1_f6_a11_f7_docked.sdf
+3,benzimidazole_a1_f6_a11_f4,OCC(Oc1ccc2nc[nH]c2c1)C(O)O,-6.91732,0.7363400459,3.5987980366,2.6499390602,3.8330981731,0.7363400459,9,32.0,results/round2_human_LDHA/poses/benzimidazole_a1_f6_a11_f4_docked.sdf
+4,benzimidazole_a1_f6_a11_f2,O=C(O)C(CO)Oc1ccc2nc[nH]c2c1,-5.95429,0.7584801912,3.5502445698,2.6927902699,4.5783791542,0.7584801912,9,31.7,results/round2_human_LDHA/poses/benzimidazole_a1_f6_a11_f2_docked.sdf
+5,purine_a0_f7_a6_f3,Cn1c(-c2nc3nc(O)cnc3[nH]2)nc2cc[nH]c2c1=O,-5.45561,0.5684412718,5.0729808807,2.8836917877,5.1478009224,0.5684412718,9,40.2,results/round2_human_LDHA/poses/purine_a0_f7_a6_f3_docked.sdf
+6,purine_a0_f7_a5_f8,Cc1cc(=O)n2nc(-n3cnc4nc(O)cnc43)nc2[nH]1,-4.94226,0.6943921447,5.5588879585,3.8600480556,5.5588879585,0.6943921447,9,33.5,results/round2_human_LDHA/poses/purine_a0_f7_a5_f8_docked.sdf
+7,purine_a0_f7_a6_f8,Cn1cc(-c2nc3nc(O)cnc3[nH]2)c2cc[nH]c2c1=O,-4.64302,0.7797210217,5.8979053497,4.5987205505,5.8979053497,0.7797210217,9,36.3,results/round2_human_LDHA/poses/purine_a0_f7_a6_f8_docked.sdf
+8,benzimidazole_a1_f6_a2_f6,CC(O)c1cc(OCCO)cc2[nH]cnc12,-4.56678,0.8448241353,4.1025919914,3.4659688473,4.2978043556,0.8448241353,9,30.9,results/round2_human_LDHA/poses/benzimidazole_a1_f6_a2_f6_docked.sdf
+9,purine_a0_f7_a6_f2,CN1Cc2nccc(-c3nc4nc(O)cnc4[nH]3)c2C1=O,-4.2124,0.8233963251,5.5557360649,4.5745725632,5.5557360649,0.8233963251,9,32.9,results/round2_human_LDHA/poses/purine_a0_f7_a6_f2_docked.sdf
+10,purine_a0_f7_a6_f5,O=C1CCc2cc(-c3nc4nc(O)cnc4[nH]3)cnc2N1,-4.1505,0.4287654459,4.8068771362,2.0610227585,5.1882309914,0.4287654459,9,35.1,results/round2_human_LDHA/poses/purine_a0_f7_a6_f5_docked.sdf

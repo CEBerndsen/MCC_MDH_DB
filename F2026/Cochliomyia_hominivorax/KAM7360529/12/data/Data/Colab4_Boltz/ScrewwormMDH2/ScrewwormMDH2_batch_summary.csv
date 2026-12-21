@@ -1,0 +1,2 @@
+job_name,status,confidence_score,complex_plddt,ptm,iptm,ligand_iptm,protein_iptm,affinity_pred_value,affinity_probability_binary,reason
+Screwworm_MDH2_Dimer_2Isopropyl_Lead,ok,0.9054751396179199,0.906358003616333,0.9167974591255188,0.9019438624382019,0.8870437741279602,0.9044309854507446,0.25561845302581787,0.4493022561073303,

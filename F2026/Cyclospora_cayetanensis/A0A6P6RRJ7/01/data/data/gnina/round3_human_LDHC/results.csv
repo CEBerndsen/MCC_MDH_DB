@@ -1,0 +1,9 @@
+rank,name,smiles,affinity_kcal_mol,CNNscore,CNNaffinity,CNN_VS,best_CNNaffinity_any_pose,best_CNNscore_any_pose,n_poses,seconds,pose_file
+1,purine_a0_f7_a6_f8_a21_f3,CCCn1c(-c2cn(C)c(=O)c3[nH]ccc23)nc2nc(O)cnc21,-8.55464,0.5109828711,5.9482841492,3.0394713879,5.9482841492,0.5109828711,9,48.6,results/round3_human_LDHC/poses/purine_a0_f7_a6_f8_a21_f3_docked.sdf
+2,purine_a0_f7_a6_f2_a9_f3,CCCn1c(-c2ccnc3c2C(=O)N(C)C3)nc2nc(O)cnc21,-7.46725,0.6768114567,5.8545794487,3.9624464512,5.8545794487,0.6768114567,9,50.5,results/round3_human_LDHC/poses/purine_a0_f7_a6_f2_a9_f3_docked.sdf
+3,purine_a0_f7_a6_f8_a0_f6,O=C(O)CCCn1cc(-c2nc3nc(O)cnc3[nH]2)c2cc[nH]c2c1=O,-7.44866,0.4741308689,5.4782528877,2.5974087715,5.667028904,0.4741308689,9,67.4,results/round3_human_LDHC/poses/purine_a0_f7_a6_f8_a0_f6_docked.sdf
+4,purine_a0_f7_a6_f2_a12_f2,O=C(O)CCN1Cc2nccc(-c3nc4nc(O)cnc4[nH]3)c2C1=O,-6.90351,0.8743249774,5.1331615448,4.4880514145,5.694858551,0.8743249774,9,55.2,results/round3_human_LDHC/poses/purine_a0_f7_a6_f2_a12_f2_docked.sdf
+5,purine_a0_f7_a6_f2_a12_f4,O=C1c2c(-c3nc4nc(O)cnc4[nH]3)ccnc2CN1CCO,-6.40792,0.8616698384,5.0105195045,4.3174133301,5.8798737526,0.8616698384,9,45.2,results/round3_human_LDHC/poses/purine_a0_f7_a6_f2_a12_f4_docked.sdf
+6,purine_a0_f7_a6_f8_a21_f1,Cn1cc(-c2nc3nc(O)cnc3n2C)c2cc[nH]c2c1=O,-5.54697,0.5130214095,4.4911589622,2.3040606976,5.4143996239,0.5130214095,9,40.4,results/round3_human_LDHC/poses/purine_a0_f7_a6_f8_a21_f1_docked.sdf
+7,purine_a0_f7_a6_f8_a21_f6,CC(C)n1c(-c2cn(C)c(=O)c3[nH]ccc23)nc2nc(O)cnc21,-5.47559,0.5644468665,5.6512336731,3.1898212433,5.8371539116,0.5644468665,9,52.8,results/round3_human_LDHC/poses/purine_a0_f7_a6_f8_a21_f6_docked.sdf
+8,purine_a0_f7_a6_f8_a21_f2,CCn1c(-c2cn(C)c(=O)c3[nH]ccc23)nc2nc(O)cnc21,-5.32351,0.505022049,5.6037883759,2.8300366402,5.7094826698,0.505022049,9,48.4,results/round3_human_LDHC/poses/purine_a0_f7_a6_f8_a21_f2_docked.sdf

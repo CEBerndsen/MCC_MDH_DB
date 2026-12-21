@@ -1,0 +1,4 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+fused_2,-5.85271,0.7868190408,3.8204007149,3.0059640408,c1(ccc2ncccc2c1)OCCO
+fused_3,-5.8072,0.8724117875,3.9927620888,3.483332634,c1(ccc2ncccc2c1)OCCC
+fused_1,-5.66502,0.727450788,3.7033455372,2.6940016747,c1(ccc2ncccc2c1)OC=C

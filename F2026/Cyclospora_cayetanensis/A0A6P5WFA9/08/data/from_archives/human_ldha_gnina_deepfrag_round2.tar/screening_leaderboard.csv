@@ -1,0 +1,4 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+4_ethoxybenzoic_acid,-5.38721,0.8987291455,3.6866424084,3.3132929802,O=C(O)c1ccc(OCC)cc1
+4_hydroxyphenylurea,-5.2757,0.7506739497,3.6889023781,2.7691628933,NC(=O)Nc1ccc(O)cc1
+4_chlorophenylurea,-5.06359,0.7369776368,3.9326038361,2.8982410431,NC(=O)Nc1ccc(Cl)cc1

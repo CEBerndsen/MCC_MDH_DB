@@ -1,0 +1,9 @@
+name,smiles
+benzenesulfonamide,NS(=O)(=O)c1ccccc1
+pyridone,O=c1[nH]cccc1
+benzenetest1,NS(=O)(=O)c1ccccc1C(=O)[O]
+pyrtest1,O=C1N=C[C@H](C=C1)C
+benzenetest1_1,c1(cccc(c1C(=O)O)O)S(=O)(=O)N
+pyrtest2,O=C1N=C(CC=C1)C
+pyrtest3,O=C1N=C[C@H](C=C1)CO
+pyrtest4,O=C1N=C(CC=C1)CO

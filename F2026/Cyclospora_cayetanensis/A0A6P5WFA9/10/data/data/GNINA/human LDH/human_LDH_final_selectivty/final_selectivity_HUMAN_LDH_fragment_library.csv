@@ -1,0 +1,8 @@
+name,smiles
+A0_benzenesulfonamide,NS(=O)(=O)c1ccccc1
+A1_bsa_glycine,NS(=O)(=O)c1cccc(NCC(=O)O)c1
+A2_bsa_carbamate_FINAL,NS(=O)(=O)c1cc(NCC(=O)O)cc(OC(N)=O)c1
+B0_pyridone,O=c1[nH]cccc1
+B1_pyr_glycinamide,O=c1[nH]ccc(CNCC(=O)O)c1
+B2_pyr_ethyl_FINAL,O=c1[nH]ccc(C(CC)NCC(=O)O)c1
+B2_pyr_hydroxymethyl_ALT,O=c1[nH]ccc(C(CO)NCC(=O)O)c1

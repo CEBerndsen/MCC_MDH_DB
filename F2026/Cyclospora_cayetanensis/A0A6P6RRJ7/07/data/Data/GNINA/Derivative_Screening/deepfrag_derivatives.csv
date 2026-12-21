@@ -1,0 +1,9 @@
+name,smiles
+picolinate_methyl,c1(ccc(cn1)C)C(=O)O
+picolinate_methoxy,c1(ccc(cn1)OC)C(=O)O
+picolinate_hydroxyl,c1(ccc(cn1)O)C(=O)O
+picolinate_hydroxymethyl,c1(ccc(cn1)CO)C(=O)O
+benzoic_acid_methoxy,c1(cc(ccc1)OC)C(=O)O
+benzoic_acid_hydroxyl,c1(cc(ccc1)O)C(=O)O
+benzoic_acid_hydroxymethyl,c1(cc(ccc1)CO)C(=O)O
+benzoic_acid_methyl,c1(cc(ccc1)C)C(=O)O

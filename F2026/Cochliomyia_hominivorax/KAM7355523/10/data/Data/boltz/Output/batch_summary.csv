@@ -1,0 +1,3 @@
+job_name,status,confidence_score,complex_plddt,ptm,iptm,ligand_iptm,protein_iptm,affinity_pred_value,affinity_probability_binary,reason
+NONHumMDH2,ok,0.8976988792419434,0.8956056833267212,0.9060716032981873,0.0,0.0,0.0,,,
+HumMDH2,ok,0.9131502509117126,0.914638876914978,0.9071957468986511,0.0,0.0,0.0,,,

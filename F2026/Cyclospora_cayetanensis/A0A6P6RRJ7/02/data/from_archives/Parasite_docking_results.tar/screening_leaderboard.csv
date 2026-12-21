@@ -1,0 +1,7 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+fused(6),-10.71757,0.3544217348,6.4869065285,2.2991006374,c1(c2c(ncn1)[C@H]([C@@H]([C@@H]2CCc1cc(cc(N)n1)C)O)O)c1cc(cc2c1ncc(c2)C)c1c2c(ncn1)[C@H](C[C@@H]2C)O
+fused(5),-10.68084,0.4472581744,6.4670915604,2.892459631,c1(c2c(ncn1)[C@H]([C@@H]([C@@H]2CCc1cc(cc(N)n1)C)O)O)c1cc(cc2c1nccc2)c1c2c(ncn1)[C@H](C[C@@H]2C)O
+fused(4),-10.51064,0.4210177958,6.4653043747,2.7220082283,c1(c2c(ncn1)[C@H](C[C@@H]2CCc1cc(cc(N)n1)C)O)c1cc(cc2c1nccc2)C1=C2C(=NC=N1)[C@H](C[C@@H]2C)O
+fused(3),-9.2712,0.5052236319,5.5378913879,2.797873497,c1(c2c(ncn1)[C@H](C[C@@H]2CCC1=CC(=CC(=N)N1)C)O)c1cccc2c1nccc2
+fused(2),-7.84547,0.4380438924,4.7292051315,2.0715994835,c1cc(c2ncccc2c1)C1=C2C(=NC=N1)[C@H](C[C@@H]2C)O
+fused(1),-5.16,0.8589897752,3.6949031353,3.1738839149,c1ccc2ncc(cc2c1)Cl

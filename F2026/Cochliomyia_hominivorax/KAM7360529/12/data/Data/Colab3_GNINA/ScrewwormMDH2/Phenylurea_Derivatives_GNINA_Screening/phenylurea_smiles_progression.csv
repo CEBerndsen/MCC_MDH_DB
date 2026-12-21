@@ -1,0 +1,7 @@
+name,smiles
+Phenylurea (starting scaffold),O=C(Nc1ccccc1)N
+"1,3-Diphenylurea",O=C(Nc1ccccc1)Nc1ccccc1
+Mono-chloro diphenylurea,O=C(Nc1ccccc1)Nc1ccccc1Cl
+Tetrazole-substituted chloro diphenylurea,O=C(Nc1ccccc1)Nc1cc(-c2nnn[nH]2)ccc1Cl
+Dichloro tetrazole diphenylurea,O=C(Nc1ccc(Cl)cc1)Nc1cc(-c2nnn[nH]2)ccc1Cl
+Final target derivative (isopropyl-dichloro tetrazole diphenylurea),CC(C)c1ccc(Cl)cc1NC(=O)Nc1cc(-c2nnn[nH]2)ccc1Cl

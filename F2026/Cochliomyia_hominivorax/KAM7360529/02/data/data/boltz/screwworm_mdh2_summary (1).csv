@@ -1,0 +1,3 @@
+job_name,status,confidence_score,complex_plddt,ptm,iptm,ligand_iptm,protein_iptm,affinity_pred_value,affinity_probability_binary,reason
+screwworm_MDH2,ok (resumed),0.8882910013198853,0.9137322306632996,0.9166804552078247,0.7865261435508728,0.7865261435508728,0.0,,,
+human_MDH2,ok (resumed),0.8482005000114441,0.8971836566925049,0.9221279621124268,0.6522678136825562,0.6522678136825562,0.0,,,

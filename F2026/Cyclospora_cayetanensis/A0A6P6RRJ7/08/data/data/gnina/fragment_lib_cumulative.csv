@@ -1,0 +1,7 @@
+name,smiles
+phenylurea,NC(=O)Nc1ccccc1
+phenylurea_iteration1_rank1,NC(=O)Nc1ccc(cc1)N
+phenylurea_iteration1_rank2,NC(=O)Nc1ccc(cc1)NC
+phenylurea_iteration2_from_rank1,c1(ccc(c(c1)F)N)NC(=O)N
+phenylurea_iteration2_from_rank2,c1(ccc(c(c1)F)NC)NC(=O)N
+phenylurea_iteration3_rank1,c1(cc(c(c(c1)F)N)C1=CC=CC=C1)NC(=O)N

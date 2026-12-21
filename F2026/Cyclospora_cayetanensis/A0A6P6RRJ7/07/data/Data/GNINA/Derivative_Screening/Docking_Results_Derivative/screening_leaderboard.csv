@@ -1,0 +1,9 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+picolinate_hydroxyl,-5.63878,0.7801290154,3.6605906487,2.8557329178,c1(ccc(cn1)O)C(=O)O
+benzoic_acid_methyl,-5.57312,0.6254802346,3.2345001698,2.0231158733,c1(cc(ccc1)C)C(=O)O
+benzoic_acid_hydroxymethyl,-5.54746,0.655144453,3.3524441719,2.1963353157,c1(cc(ccc1)CO)C(=O)O
+benzoic_acid_methoxy,-5.42886,0.7149838805,3.3833763599,2.419059515,c1(cc(ccc1)OC)C(=O)O
+picolinate_methoxy,-5.41839,0.436665684,3.1930930614,1.3943141699,c1(ccc(cn1)OC)C(=O)O
+picolinate_hydroxymethyl,-5.29901,0.7467543483,3.4282233715,2.5600407124,c1(ccc(cn1)CO)C(=O)O
+picolinate_methyl,-5.00522,0.7947166562,3.3819923401,2.687725544,c1(ccc(cn1)C)C(=O)O
+benzoic_acid_hydroxyl,-4.99618,0.8973272443,3.6844782829,3.3061828613,c1(cc(ccc1)O)C(=O)O

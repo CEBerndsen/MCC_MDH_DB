@@ -1,0 +1,4 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+benzenesulfonamide_OH,-5.10219,0.7017285824,3.204436779,2.2486448288,NS(=O)(=O)c1ccc(cc1)O
+benzenesulfonamide,-4.98714,0.8607301712,3.3173995018,2.8553857803,NS(=O)(=O)c1ccccc1
+phenylurea,-3.9169,0.7014530301,2.8649954796,2.0096597672,NC(=O)Nc1ccccc1

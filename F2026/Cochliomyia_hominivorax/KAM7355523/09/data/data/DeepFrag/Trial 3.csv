@@ -1,0 +1,6 @@
+﻿name,smiles
+test1,c1(ccc2occc2c1)[C@@H](CC)C(=O)O
+test2,c1(ccc2occc2c1)[C@@H](CCO)C(=O)O
+test3,c1(ccc2occc2c1)[C@@H](CCC)C(=O)O
+test4,c1(ccc2occc2c1)[C@@H](CC=O)C(=O)O
+test5,c1(ccc2occc2c1)[C@@H](CC[NH3])C(=O)O

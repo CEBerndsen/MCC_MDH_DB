@@ -1,0 +1,2 @@
+job_name,status,confidence_score,complex_plddt,ptm,iptm,ligand_iptm,protein_iptm,affinity_pred_value,affinity_probability_binary,reason
+Human_MDH2_Dimer_2Isopropyl_Lead,ok,0.909191906452179,0.9050108790397644,0.9334080219268799,0.9259159564971924,0.9370077848434448,0.9271535277366638,0.11215087026357651,0.486550897359848,

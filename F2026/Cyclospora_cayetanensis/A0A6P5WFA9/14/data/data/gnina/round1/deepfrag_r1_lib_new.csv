@@ -1,0 +1,6 @@
+name,smiles
+benzenesulfonamide,NS(=O)(=O)c1ccccc1
+test1,NS(=O)(=O)c1ccc(cc1)C1=C2C(=NC=N1)[C@H](C[C@@H]2C)O
+test2,NS(=O)(=O)c1ccc(cc1)[C@@]1(O)C(=O)NC2=C1C=CC=C2
+test3,NS(=O)(=O)c1ccc(cc1)C1=C2C(=NC=C1)CN(C2=O)C
+test4,NS(=O)(=O)c1ccc(cc1)C1=CC2=C(N=C1)NC(=O)CC2

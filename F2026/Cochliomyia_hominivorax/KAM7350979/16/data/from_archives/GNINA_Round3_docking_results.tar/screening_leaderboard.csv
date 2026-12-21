@@ -1,0 +1,5 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+round2_rank1_hydroxyl,-5.51978,0.72946316,4.0521287918,2.9558787346,c1(ccc(c(c1)O)N(C)CC)C(F)(F)F
+round2_rank3_ethoxy,-5.49157,0.8252911568,4.3439621925,3.5850336552,c1(ccc(c(c1)OCC)N(C)CC)C(F)(F)F
+round2_rank2_methoxy,-5.31365,0.7471143007,4.0488915443,3.0249848366,c1(ccc(c(c1)OC)N(C)CC)C(F)(F)F
+trifluoromethylbenzene_rank1,-5.26333,0.7815492749,3.7787032127,2.9532427788,c1(ccc(cc1)N(C)CC)C(F)(F)F

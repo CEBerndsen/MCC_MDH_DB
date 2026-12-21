@@ -1,0 +1,4 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+picolinate_dihydroxyl,-5.95175,0.6778507829,3.8706555367,2.6237268448,c1(cc(c(cn1)O)O)C(=O)O
+picolinate_hydroxyl_ethoxy,-5.6161,0.5043674707,3.6714484692,1.8517591953,c1(cc(c(cn1)O)OCC)C(=O)O
+picolinate_hydroxyl_methoxy,-5.5543,0.5244161487,3.6142113209,1.8953508139,c1(cc(c(cn1)O)OC)C(=O)O

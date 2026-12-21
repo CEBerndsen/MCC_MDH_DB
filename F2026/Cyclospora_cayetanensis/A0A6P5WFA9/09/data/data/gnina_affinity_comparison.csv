@@ -1,0 +1,9 @@
+compound,parasite_affinity_kcal_mol,human_LDHA_affinity_kcal_mol,selectivity_gap_kcal_mol
+para_rank2_hydroxyoxindole,-10.40,-7.26,3.14
+para_rank3_methylpyridinone,-8.56,-7.12,1.44
+para_rank5_purinone,-8.19,-6.68,1.51
+para_rank6_dihydroquinolinone,-8.05,-7.27,0.78
+para_rank4_isoindolinone,-8.04,-6.90,1.14
+para_rank1_pyrimidinol,-7.62,-6.77,0.85
+para_chloro,-6.37,-5.08,1.29
+parent_benzenesulfonamide,-6.25,-5.15,1.10

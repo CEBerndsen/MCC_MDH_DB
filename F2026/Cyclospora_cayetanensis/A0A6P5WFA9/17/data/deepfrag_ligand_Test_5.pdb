@@ -1,0 +1,26 @@
+HETATM    1  C1  UNL     1      14.451  13.932  -4.527  1.00  0.00           C  
+HETATM    2  C2  UNL     1      14.734  13.434  -3.250  1.00  0.00           C  
+HETATM    3  C3  UNL     1      13.958  13.825  -2.156  1.00  0.00           C  
+HETATM    4  C4  UNL     1      12.893  14.712  -2.333  1.00  0.00           C  
+HETATM    5  C5  UNL     1      12.592  15.214  -3.605  1.00  0.00           C  
+HETATM    6  C6  UNL     1      13.376  14.816  -4.706  1.00  0.00           C  
+HETATM    7  N1  UNL     1      14.389  12.692  -7.090  1.00  0.00           N  
+HETATM    8  S1  UNL     1      15.416  13.431  -5.911  1.00  0.00           S  
+HETATM    9  O1  UNL     1      16.099  14.627  -6.513  1.00  0.00           O  
+HETATM   10  O2  UNL     1      16.465  12.445  -5.475  1.00  0.00           O  
+HETATM   11  O3  UNL     1      11.509  16.097  -3.733  1.00  0.00           O  
+HETATM   12  C7  UNL     1      10.190  15.827  -3.269  1.00  0.00           C  
+HETATM   13  C8  UNL     1       9.274  15.695  -4.442  1.00  0.00           C  
+HETATM   14  O4  UNL     1       8.030  15.808  -4.284  1.00  0.00           O  
+HETATM   15  N2  UNL     1       9.800  15.397  -5.736  1.00  0.00           N  
+CONECT    1    2    2    6    8
+CONECT    2    3
+CONECT    3    4    4
+CONECT    4    5
+CONECT    5    6    6   11
+CONECT    7    8
+CONECT    8    9    9   10   10
+CONECT   11   12
+CONECT   12   13
+CONECT   13   14   14   15
+END

@@ -1,0 +1,3 @@
+complex,confidence_score,complex_plddt,ptm,ligand_iptm,log10_IC50_uM
+parasite_LDH_lead,0.9604,0.9735,0.9653,0.9080,1.8433
+human_LDHA_lead,0.8709,0.9234,0.9642,0.6606,1.5467

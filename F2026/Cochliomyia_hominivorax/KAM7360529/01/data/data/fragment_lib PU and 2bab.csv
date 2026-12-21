@@ -1,0 +1,9 @@
+name,smiles
+phenylurea,NC(=O)Nc1ccccc1
+2,NC(=O)Nc1ccc(OCCN)cc1
+2a,NC(=O)Nc1cc(OC)c(OCCN)cc1
+2b,NC(=O)Nc1cc(OCC)c(OCCN)cc1
+2c,NC(=O)Nc1cc(OC=C)c(OCCN)cc1
+2ba,c1(cc(c(cc1)OC[C@@H](N)C(=O)[O])OCC)NC(=O)N
+2bb,c1(cc(c(cc1)OCCNC)OCC)NC(=O)N
+2bab,c1(cc(c(cc1)OC[C@@H](N)C(=O)O)O[C@H](C)C)NC(=O)N

@@ -1,0 +1,43 @@
+HETATM    1  C1  UNL     1     -21.463  -3.565   5.912  1.00  0.00           C  
+HETATM    2  C2  UNL     1     -21.212  -2.393   6.663  1.00  0.00           C  
+HETATM    3  C3  UNL     1     -22.249  -1.478   6.949  1.00  0.00           C  
+HETATM    4  C4  UNL     1     -23.561  -1.740   6.479  1.00  0.00           C  
+HETATM    5  C5  UNL     1     -23.803  -2.916   5.754  1.00  0.00           C  
+HETATM    6  C6  UNL     1     -22.762  -3.794   5.406  1.00  0.00           C  
+HETATM    7  O1  UNL     1     -19.915  -2.125   7.110  1.00  0.00           O  
+HETATM    8  C7  UNL     1     -20.328  -4.511   5.536  1.00  0.00           C  
+HETATM    9  F1  UNL     1     -20.143  -5.428   6.556  1.00  0.00           F  
+HETATM   10  F2  UNL     1     -19.146  -3.818   5.335  1.00  0.00           F  
+HETATM   11  F3  UNL     1     -20.594  -5.196   4.362  1.00  0.00           F  
+HETATM   12  O2  UNL     1     -22.988  -4.898   4.564  1.00  0.00           O  
+HETATM   13  C8  UNL     1     -24.258  -5.508   4.335  1.00  0.00           C  
+HETATM   14  F4  UNL     1     -24.767  -6.017   5.518  1.00  0.00           F  
+HETATM   15  O3  UNL     1     -24.596  -0.829   6.740  1.00  0.00           O  
+HETATM   16  C9  UNL     1     -25.988  -1.142   6.883  1.00  0.00           C  
+HETATM   17  C10 UNL     1     -26.694  -0.105   7.786  1.00  0.00           C  
+HETATM   18  N1  UNL     1     -27.764  -0.656   8.656  1.00  0.00           N  
+HETATM   19  C11 UNL     1     -29.116  -0.401   8.124  1.00  0.00           C  
+HETATM   20  C12 UNL     1     -27.674  -0.269  10.082  1.00  0.00           C  
+HETATM   21  C13 UNL     1     -27.577  -1.492  11.001  1.00  0.00           C  
+HETATM   22  O4  UNL     1     -26.779  -2.481  10.405  1.00  0.00           O  
+HETATM   23  O5  UNL     1     -21.906  -0.329   7.690  1.00  0.00           O  
+HETATM   24  C14 UNL     1     -21.877   1.021   7.227  1.00  0.00           C  
+HETATM   25  F5  UNL     1     -20.569   1.471   7.160  1.00  0.00           F  
+CONECT    1    2    6    6    8
+CONECT    2    3    3    7
+CONECT    3    4   23
+CONECT    4    5    5   15
+CONECT    5    6
+CONECT    6   12
+CONECT    8    9   10   11
+CONECT   12   13
+CONECT   13   14
+CONECT   15   16
+CONECT   16   17
+CONECT   17   18
+CONECT   18   19   20
+CONECT   20   21
+CONECT   21   22
+CONECT   23   24
+CONECT   24   25
+END

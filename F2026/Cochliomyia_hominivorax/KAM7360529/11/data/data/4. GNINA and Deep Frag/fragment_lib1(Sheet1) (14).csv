@@ -1,0 +1,16 @@
+name,smiles
+benzenesulfonamide,NS(=O)(=O)c1ccccc1
+test_mol_1,NS(=O)(=O)c1ccccc1O
+test_mol_2,NS(=O)(=O)c1ccccc1OC
+test_mol_2a,c1(ccccc1OCCCCO)S(=O)(=O)N
+test_mol_2b,c1(ccccc1OCCCC)S(=O)(=O)N
+test_mol_2ab,c1(cccc(c1OCCCCO)Cl)S(=O)(=O)N
+test_mol_2ac,c1(ccccc1OC[C@@H](CCO)C)S(=O)(=O)N
+test_mol_2ad,c1(ccccc1OC[C@@H](CCO)CO)S(=O)(=O)N
+test_mol_2ad1,c1(cc(ccc1OC[C@H](CO)CCO)F)S(=O)(=O)N
+test_mol_2ad1a,c1(cc(ccc1OC[C@H](CO)[C@H](CO)O)F)S(=O)(=O)N
+test_mol_2ad1ab,c1(cc(ccc1OC[C@](CO)([C@@H](O)CO)O)F)S(=O)(=O)N
+test_mol_2ad1ac,c1(cc(ccc1OC[C@H](CO)[C@@](O)(CO)O)F)S(=O)(=O)N
+test_mol_2ad1ad,c1(cc(ccc1OC[C@H](COC)[C@@H](O)CO)F)S(=O)(=O)N
+test_mol_2ad1ac1,O(c1c(cc(cc1)F)S(=O)(=O)N)C[C@@H](C(O)(O)CO)COC
+test_mol_2ad1ac2,O(c1c(cc(cc1)F)S(=O)(=O)N)C[C@@H](C(O)(O)CO)[C@H](O)O

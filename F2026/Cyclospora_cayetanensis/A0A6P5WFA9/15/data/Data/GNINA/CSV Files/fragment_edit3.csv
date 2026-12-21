@@ -1,0 +1,9 @@
+name,smiles,
+benzoic_acid,O=C(O)c1ccccc1,
+benzoic_acid_test_3,c1(ccc(cc1)OCC)C(=O)O,
+benzimidazole,c1ccc2[nH]cnc2c1,
+benzimidazole_test_1,C1(=CC=C2N=CN=C2C1)C(=O)[O],
+benzimidazole_test_3,c1(ccc2[nH]cnc2c1O)C(=O)O,
+benzimidazole_test_4,c1(ccc2[nH]cnc2c1OC)C(=O)O,from test 1
+benzimidazole_test_5,C1(=C(C=C2N=CN=C2[C@H]1O)O)C(=O)O,from test 3
+benzimidazole_test_6,C1(=C(C=C2N=CN=C2[C@H]1O)OC)C(=O)O,

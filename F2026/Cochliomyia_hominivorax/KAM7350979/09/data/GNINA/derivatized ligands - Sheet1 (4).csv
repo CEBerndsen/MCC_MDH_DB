@@ -1,0 +1,5 @@
+name,smiles
+test molecule 1,C1(=NC2=NC=NC2=NC1)C
+test molecule 2,NC(=O)Nc1cccc(c1)C(=O)[O]
+test molecule 3,c1(ccc(c(c1)C(=O)O)OC)NC(=O)N
+test molecule 4,c1(ccc(c(c1)C(=O)O)OCCCCO)NC(=O)N

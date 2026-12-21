@@ -1,0 +1,7 @@
+name,smiles
+fused(1),c1ccc2ncc(cc2c1)Cl
+fused(2),c1cc(c2ncccc2c1)C1=C2C(=NC=N1)[C@H](C[C@@H]2C)O
+fused(3),c1(c2c(ncn1)[C@H](C[C@@H]2CCC1=CC(=CC(=N)N1)C)O)c1cccc2c1nccc2
+fused(4),c1(c2c(ncn1)[C@H](C[C@@H]2CCc1cc(cc(N)n1)C)O)c1cc(cc2c1nccc2)C1=C2C(=NC=N1)[C@H](C[C@@H]2C)O
+fused(5),c1(c2c(ncn1)[C@H]([C@@H]([C@@H]2CCc1cc(cc(N)n1)C)O)O)c1cc(cc2c1nccc2)c1c2c(ncn1)[C@H](C[C@@H]2C)O
+fused(6),c1(c2c(ncn1)[C@H]([C@@H]([C@@H]2CCc1cc(cc(N)n1)C)O)O)c1cc(cc2c1ncc(c2)C)c1c2c(ncn1)[C@H](C[C@@H]2C)O

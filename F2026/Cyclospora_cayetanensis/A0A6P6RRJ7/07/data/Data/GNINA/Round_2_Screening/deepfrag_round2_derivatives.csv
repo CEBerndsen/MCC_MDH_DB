@@ -1,0 +1,4 @@
+name,smiles
+picolinate_dihydroxyl,c1(cc(c(cn1)O)O)C(=O)O
+picolinate_hydroxyl_methoxy,c1(cc(c(cn1)O)OC)C(=O)O
+picolinate_hydroxyl_ethoxy,c1(cc(c(cn1)O)OCC)C(=O)O

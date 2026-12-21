@@ -1,0 +1,3 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+Phenylurea_Ortho_OH_DeepFrag,-6.29347,0.2830538154,3.5762760639,1.0122785568,NC(=O)Nc1ccccc1O
+Phenylurea_Original,-5.68417,0.5075920224,3.7316775322,1.8941696882,NC(=O)Nc1ccccc1

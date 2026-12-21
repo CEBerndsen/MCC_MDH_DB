@@ -1,0 +1,3 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+Picolinate_carboxamide,-6.15788,0.7727448344,3.6883788109,2.8501756191,NC(=O)c1ccc(C(=O)O)nc1
+Picolinate,-5.74487,0.5994236469,3.1535582542,1.89031744,O=C(O)c1ccccn1

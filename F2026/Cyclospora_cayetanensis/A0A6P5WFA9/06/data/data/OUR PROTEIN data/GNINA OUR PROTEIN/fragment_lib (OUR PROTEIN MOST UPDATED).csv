@@ -1,0 +1,6 @@
+name,smiles
+benzenesulfonamide,N(S(=O)(=O)c1ccccc1)C
+phenylurea,NC(=O)Nc1ccccc1O
+quinoline,c1ccc2nc(ccc2c1)N
+benzoic_acid,c1(ccccc1)C(=O)OC
+benzofuran,c1c(cc2occc2c1)O

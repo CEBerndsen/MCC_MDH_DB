@@ -1,0 +1,14 @@
+name,smiles
+Quinoline *F,c1cc(c2ncccc2c1)F
+Quinoline *O,c1cc(c2ncccc2c1)O
+Quinoline *Cl,c1cc(c2ncccc2c1)Cl
+Benzofuran *O,Oc1cc2ccccc2o1
+Benzofuran *OC,COc1cc2ccccc2o1
+Benzofuran *ON,ONOc1cc2ccccc2o1
+Phenylurea *C,NC(=O)N(c1ccccc1)C
+Phenylurea *OC,NC(=O)N(c1ccccc1)CO
+Phenylurea *ON,ONC(=O)Nc1ccccc1
+Picolinate *O,OC(=O)c1ccccn1
+Picolinate *OC,COC(=O)c1ccccn1
+Picolinate *ON,NOC(=O)c1ccccn1
+,

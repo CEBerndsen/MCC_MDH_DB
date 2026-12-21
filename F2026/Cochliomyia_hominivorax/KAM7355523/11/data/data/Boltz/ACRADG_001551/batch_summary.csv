@@ -1,0 +1,2 @@
+job_name,status,confidence_score,complex_plddt,ptm,iptm,ligand_iptm,protein_iptm,affinity_pred_value,affinity_probability_binary,reason
+myprotein,ok,0.8707160949707031,0.8917080163955688,0.9110433459281921,0.786748468875885,0.786748468875885,0.0,,,

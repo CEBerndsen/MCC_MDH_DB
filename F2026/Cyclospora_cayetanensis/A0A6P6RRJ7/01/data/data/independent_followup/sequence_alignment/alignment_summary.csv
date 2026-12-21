@@ -1,0 +1,5 @@
+human_gene,uniprot,parasite_length_aa,human_length_aa,BLOSUM62_global_score,identical_residue_pairs,aligned_residue_pairs,identity_pct_of_residue_pairs,alignment_columns_including_gaps,identity_pct_of_columns,parasite_coverage_pct,human_coverage_pct
+LDHA,P00338,330,332,382.0,106,311,34.08,351,30.20,94.24,93.67
+LDHB,P07195,330,334,379.0,102,308,33.12,356,28.65,93.33,92.22
+LDHC,P07864,330,332,403.0,111,311,35.69,351,31.62,94.24,93.67
+LDHD,Q86WU2,330,507,4.0,84,288,29.17,549,15.30,87.27,56.80

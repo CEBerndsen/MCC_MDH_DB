@@ -1,0 +1,4 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+Cl-phen,-6.05981,0.8613990545,4.1591882706,3.5827207565,NC(=O)Nc1cc(ccc1)Cl
+F-phen.,-5.94955,0.8956168294,4.1692991257,3.7340943813,NC(=O)Nc1cc(ccc1)F
+phenylurea,-5.80825,0.885178566,3.9438209534,3.4909858704,NC(=O)Nc1ccccc1

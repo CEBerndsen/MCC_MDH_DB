@@ -1,0 +1,5 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+4_hydroxybenzoic_acid,-4.99189,0.911929965,3.5995845795,3.2825689316,O=C(O)c1ccc(O)cc1
+phenylurea_original,-4.91267,0.7898575664,3.4242482185,2.7046682835,NC(=O)Nc1ccccc1
+fluorophenylurea_candidate,-4.90078,0.6158277988,3.0673229694,1.8889427185,NC(=O)Nc1ccc(F)cc1
+benzoic_acid_original,-4.79815,0.913728416,2.9574961662,2.7023482323,O=C(O)c1ccccc1

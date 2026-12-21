@@ -1,0 +1,3 @@
+job_name,status,confidence_score,complex_plddt,ptm,iptm,ligand_iptm,protein_iptm,affinity_pred_value,affinity_probability_binary,reason
+cyclospora_LDH_carbamate,ok,0.9453956484794617,0.9574054479598999,0.9608412384986877,0.8973565101623535,0.8973565101623535,0.0,,,
+human_LDHA_carbamate,ok,0.9437899589538574,0.9556143879890442,0.9728622436523438,0.8964921832084656,0.8964921832084656,0.0,,,

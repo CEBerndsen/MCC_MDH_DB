@@ -1,0 +1,5 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+test_molecule_2,-5.50066,0.7582843304,3.2643020153,2.4752690792,NC(=O)Nc1cccc(c1)C(=O)[O]
+test_molecule_3,-5.40074,0.6814685464,3.3133072853,2.2579147816,c1(ccc(c(c1)C(=O)O)OC)NC(=O)N
+test_molecule_4,-5.19277,0.5676453114,3.4491772652,1.9579093456,c1(ccc(c(c1)C(=O)O)OCCCCO)NC(=O)N
+test_molecule_1,-3.83753,0.6947407722,3.0792536736,2.1392831802,C1(=NC2=NC=NC2=NC1)C

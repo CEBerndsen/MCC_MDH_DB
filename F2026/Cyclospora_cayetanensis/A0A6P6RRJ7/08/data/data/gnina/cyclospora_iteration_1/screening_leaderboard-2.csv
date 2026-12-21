@@ -1,0 +1,4 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+phenylurea_iteration1_rank1,-5.83171,0.7161589265,3.6769843102,2.6333050728,NC(=O)Nc1ccc(cc1)N
+phenylurea_iteration1_rank2,-5.74244,0.7188600302,3.8638103008,2.7775387764,NC(=O)Nc1ccc(cc1)NC
+phenylurea,-5.4896,0.7472213507,3.4153149128,2.5519962311,NC(=O)Nc1ccccc1

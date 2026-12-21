@@ -1,0 +1,2 @@
+job_name,status,confidence_score,complex_plddt,ptm,iptm,ligand_iptm,protein_iptm,affinity_pred_value,affinity_probability_binary,reason
+Parasite_LDH_Final,ok,0.9477324485778809,0.9490395188331604,0.9554188847541809,0.9425042271614075,0.7830506563186646,0.9494965672492981,2.0866456031799316,0.1274302750825882,

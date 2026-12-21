@@ -1,0 +1,6 @@
+index,Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score
+0,Benzofuran_*ON,-4.77,0.518,3.03,1.5714
+1,Phenylurea_*ON,-4.66,0.7587,3.35,2.5441
+2,Benzofuran_*O,-3.79,0.6284,3.03,1.9059
+3,Benzofuran_*OC,-3.76,0.664,2.95,1.9603
+,,,,,

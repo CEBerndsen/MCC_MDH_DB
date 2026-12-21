@@ -1,0 +1,10 @@
+name,smiles
+test,C1(=C[N+](=CC=C1)CC=O)C(=O)N
+nicotinamide,NC(=O)c1cccnc1
+test2,C1(=C[N+](=CC=C1)CCC)C(=O)N
+retest2_1,c1(c[n+](ccc1)C[C@H](C)C)C(=O)N
+retest2_2,c1(c[n+](ccc1)C[C@H](C)CO)C(=O)N
+retest2_3,c1(c[n+](ccc1)C[C@H](C)CF)C(=O)N
+retest1_1,c1(c[n+](ccc1)CC(=O)O)C(=O)N
+retest1_2,c1(c[n+](ccc1)CC(=O)OCC)C(=O)N
+retest1_3,c1(c[n+](ccc1)CC(=O)OCCF)C(=O)N

@@ -1,0 +1,6 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+glycine,-6.66531,0.8830671906,4.5085172653,3.981323719,NS(=O)(=O)c1cccc(NCC(=O)O)c1
+glycolamide,-6.54655,0.8766787648,4.4373426437,3.8901240826,NS(=O)(=O)c1cccc(NC(=O)CO)c1
+acetamide,-6.39786,0.7868948579,4.1559858322,3.2703239918,NS(=O)(=O)c1cccc(NC(C)=O)c1
+ethanolamine,-6.29521,0.7866075039,4.0450224876,3.1818449497,NS(=O)(=O)c1cccc(NCCO)c1
+methylethanolamine,-6.04708,0.5342550874,3.9814581871,2.127114296,NS(=O)(=O)c1cccc(N(C)CCO)c1

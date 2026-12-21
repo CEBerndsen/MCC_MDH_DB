@@ -1,0 +1,17 @@
+name,smiles
+nicotinamide,NC(=O)c1cccnc1
+benzoic_acid,O=C(O)c1ccccc1
+newestNicotestDiva,c1(c2c(ncn1)[C@H]([C@@H]([C@@H]2CCO)OCCC)O)c1cc(c(cn1)C(=O)N)CC
+test_nicotamideDiva,c1(ccc(nc1)C1=C2C(=NC=N1)[C@H](C[C@@H]2C)O)C(=O)N
+test_nicotamide_1,c1(c2c(ncn1)[C@H]([C@@H]([C@@H]2C)OCCO)O)c1ccc(cn1)C(=O)N
+NicotestDiva1_2,c1(c2c(ncn1)[C@H]([C@@H]([C@@H]2CCO)OC[C@@H](C)[C@H](C)COC(=O)C[NH3])O)c1cc(c(cn1)C(=O)N)CC
+NicotestDiva1,c1(c2c(ncn1)[C@H]([C@@H]([C@@H]2CCO)OC[C@@H](C)C(C)C)O)c1cc(c(cn1)C(=O)N)CC
+nicotestDiva2,c1(c2c(ncn1)[C@H]([C@@H]([C@@H]2CCO)OC[C@@H](C)CBr)O)c1cc(c(cn1)C(=O)N)CC
+NicotestChosen,c1(c2c(ncn1)[C@H]([C@@H]([C@@H]2CCO)OC[C@@H](C)[C@H](C)COCCC)O)c1cc(c(cn1)C(=O)N)CC
+,
+,
+,
+,
+,
+,
+,

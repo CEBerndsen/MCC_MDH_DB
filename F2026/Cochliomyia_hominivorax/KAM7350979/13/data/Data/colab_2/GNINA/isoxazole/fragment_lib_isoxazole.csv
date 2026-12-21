@@ -1,0 +1,26 @@
+name,smiles,,Best Affinity,CNN Pose Score,CNN Affinity,CNN VS Score
+isoxazole,c1conc1,,-3.77,0.85,3.39,2.878
+testmolecule1,c1conc1C(=O)[O],,,,,
+testmolecule2,c1conc1CO,,,,,
+testmolecule3,c1conc1C,,-4.3,0.8315,3.56,2.9635
+testmolecule4,c1conc1C=O,,,,,
+testmolecule5,c1conc1C(O)O,,,,,
+testmolecule6,c1conc1CC,,,,,
+testmolecule7,c1conc1C(=O)OC=C,,,,,
+testmolecule8,c1conc1CCO,,,,,
+testmolecule9,c1conc1C(=O)OC,,,,,
+testmolecule10,c1conc1CC(=O)[O],,,,,
+testmolecule11,c1conc1C(=O)OO,,,,,
+testmolecule12,c1conc1COC,,,,,
+testmolecule13,c1conc1CO,,,,,
+testmolecule14,c1conc1COC,,-4.54,0.8447,3.64,3.0773
+testmolecule15,c1conc1COCCC,,,,,
+testmolecule16,c1conc1COC=C,,,,,
+testmolecule17,c1conc1COCC,,,,,
+testmolecule18,c1conc1CC(=O)[O],,,,,
+testmolecule19,c1conc1COCCC,,,,,
+testmolecule20,c1conc1COCC,,,,,
+testmolecule21,c1conc1COCCCC,,,,,
+testmolecule22,c1conc1COCCO,,,,,
+testmolecule23,c1conc1COCC(C)C,,,,,
+testmolecule24,c1conc1COC[C](C)CO,,,,,

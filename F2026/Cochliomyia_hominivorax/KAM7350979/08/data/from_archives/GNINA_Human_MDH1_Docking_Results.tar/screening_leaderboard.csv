@@ -1,0 +1,4 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+nicotinamide_fragment1,-4.11642,0.7337421179,3.0493271351,2.2374198437,c1(ccc(nc1)N)C(=O)N
+nicotinamide_fragment2,-3.9761,0.7288206816,3.2438762188,2.3642041683,c1(c(cc(nc1)N)F)C(=O)N
+nicotinamide,-3.63358,0.6961075068,2.8829889297,2.0068702698,NC(=O)c1cccnc1

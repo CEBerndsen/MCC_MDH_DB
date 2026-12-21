@@ -1,0 +1,5 @@
+name,smiles
+phenylurea_original,NC(=O)Nc1ccccc1
+fluorophenylurea_candidate,NC(=O)Nc1ccc(F)cc1
+benzoic_acid_original,O=C(O)c1ccccc1
+4_hydroxybenzoic_acid,O=C(O)c1ccc(O)cc1

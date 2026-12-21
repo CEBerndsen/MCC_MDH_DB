@@ -1,0 +1,11 @@
+name,smiles
+benzimidazole_a1_f6_a11_f7,O=C(O)CC(CO)Oc1ccc2nc[nH]c2c1
+purine_a0_f7_a6_f5,O=C1CCc2cc(-c3nc4nc(O)cnc4[nH]3)cnc2N1
+purine_a0_f7_a6_f8,Cn1cc(-c2nc3nc(O)cnc3[nH]2)c2cc[nH]c2c1=O
+purine_a0_f7_a6_f2,CN1Cc2nccc(-c3nc4nc(O)cnc4[nH]3)c2C1=O
+purine_a0_f7_a5_f2,CC1CC(O)c2ncnc(-n3cnc4nc(O)cnc43)c21
+benzimidazole_a1_f6_a11_f2,O=C(O)C(CO)Oc1ccc2nc[nH]c2c1
+purine_a0_f7_a5_f8,Cc1cc(=O)n2nc(-n3cnc4nc(O)cnc43)nc2[nH]1
+benzimidazole_a1_f6_a11_f4,OCC(Oc1ccc2nc[nH]c2c1)C(O)O
+purine_a0_f7_a6_f3,Cn1c(-c2nc3nc(O)cnc3[nH]2)nc2cc[nH]c2c1=O
+benzimidazole_a1_f6_a2_f6,CC(O)c1cc(OCCO)cc2[nH]cnc12

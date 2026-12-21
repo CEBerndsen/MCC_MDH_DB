@@ -1,0 +1,6 @@
+name,smiles
+glycine,NS(=O)(=O)c1cccc(NCC(=O)O)c1
+ethanolamine,NS(=O)(=O)c1cccc(NCCO)c1
+glycolamide,NS(=O)(=O)c1cccc(NC(=O)CO)c1
+acetamide,NS(=O)(=O)c1cccc(NC(C)=O)c1
+methylethanolamine,NS(=O)(=O)c1cccc(N(C)CCO)c1

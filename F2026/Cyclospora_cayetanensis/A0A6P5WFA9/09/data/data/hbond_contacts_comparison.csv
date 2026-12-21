@@ -1,0 +1,10 @@
+complex,residue,residue_atom,ligand_atom,distance_angstrom
+parasite_LDH,HIS176,NE2,O4,2.79
+parasite_LDH,ARG152,NH1,O4,2.88
+parasite_LDH,ARG152,NH2,O1,3.03
+parasite_LDH,ARG152,NH2,O4,3.50
+human_LDHA,GLU192,OE2,O2,2.51
+human_LDHA,ARG106,NH2,O3,2.61
+human_LDHA,HIS193,O,N2,2.97
+human_LDHA,HIS193,O,O2,3.22
+human_LDHA,HIS193,NE2,O1,3.36

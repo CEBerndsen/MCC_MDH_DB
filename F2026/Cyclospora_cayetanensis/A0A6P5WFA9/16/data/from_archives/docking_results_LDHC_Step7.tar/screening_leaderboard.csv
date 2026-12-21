@@ -1,0 +1,5 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+DeepFragR2_05,-9.22524,0.2680432796,5.4832420349,1.469746232,c1(ccc(cc1)OCc1cc(c(c(N)n1)C1=CC2=C(C=C1)CCNC2=O)C)S(=O)(=O)N
+DeepFragR2_02,-9.01456,0.1695966423,4.9046049118,0.8318045139,c1(ccc(cc1)OCc1cc(c(c(N)n1)C1=CC=C(C=C1)C)C)S(=O)(=O)N
+DeepFragR1_12_amino,-7.31994,0.6642163992,5.2082333565,3.4593939781,NS(=O)(=O)c1ccc(OCc2cc(C)cc(N)n2)cc1
+benzenesulfonamide,-5.1004,0.651057899,3.3125584126,2.1566672325,NS(=O)(=O)c1ccccc1

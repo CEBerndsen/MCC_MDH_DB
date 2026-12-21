@@ -1,0 +1,3 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+test_mol_2ad1ac2,-4.88425,0.2348001003,3.2506942749,0.7632633448,O(c1c(cc(cc1)F)S(=O)(=O)N)C[C@@H](C(O)(O)CO)[C@H](O)O
+benzenesulfonamide,-4.29013,0.7329090834,3.3457188606,2.4521076679,NS(=O)(=O)c1ccccc1

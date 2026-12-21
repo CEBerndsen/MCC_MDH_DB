@@ -1,0 +1,6 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+phenylurea,-5.05118,0.6855117679,3.6206600666,2.4820051193,NC(=O)Nc1ccccc1O
+quinoline,-5.01512,0.5571748018,3.2374236584,1.8038108349,c1ccc2nc(ccc2c1)N
+benzenesulfonamide,-4.88932,0.5835068822,3.2316188812,1.885671854,N(S(=O)(=O)c1ccccc1)C
+benzofuran,-4.62535,0.7133188844,3.2828330994,2.3417067528,c1c(cc2occc2c1)O
+benzoic_acid,-4.37882,0.6440133452,2.9728226662,1.9145374298,c1(ccccc1)C(=O)OC

@@ -1,0 +1,13 @@
+target,input_structure,identifier_note,rank,pocketeer_csv_pocket_id,score,box_center_x_A,box_center_y_A,box_center_z_A,box_size_x_A,box_size_y_A,box_size_z_A
+Cyclospora cayetanensis,AlphaFold A0A6P6RRJ7,PDB pocket_id 1; Colab zero-based Pocket 0,0,1,0.984387,4.612985,9.398755,2.627789,39.356,35.32,53.990997
+Cyclospora cayetanensis,AlphaFold A0A6P6RRJ7,PDB pocket_id 9; Colab zero-based Pocket 8,1,9,0.714022,14.256127,1.055751,-3.642234,21.682999,28.464,38.427002
+Cyclospora cayetanensis,AlphaFold A0A6P6RRJ7,PDB pocket_id 7; Colab zero-based Pocket 6,2,7,0.637582,12.684385,-8.651327,-0.702029,23.979,20.149002,24.791
+Human LDHA,PDB 1I10 chain A,PDB pocket_id 8; Colab zero-based Pocket 7,0,8,0.896755,6.092427,-10.364229,153.90276,33.095,34.201,28.543
+Human LDHA,PDB 1I10 chain A,PDB pocket_id 4; Colab zero-based Pocket 3,1,4,0.664208,10.581647,-34.22227,142.53183,30.475,22.56,29.878998
+Human LDHA,PDB 1I10 chain A,PDB pocket_id 3; Colab zero-based Pocket 2,2,3,0.637406,14.31543,-19.500008,140.53629,26.886,26.022001,32.912994
+Human LDHB,PDB 1I0Z chain A,PDB pocket_id 6; Colab zero-based Pocket 5,0,6,0.932013,14.485556,38.304424,55.893185,35.179,35.934002,37.563
+Human LDHB,PDB 1I0Z chain A,PDB pocket_id 2; Colab zero-based Pocket 1,1,2,0.581529,25.948162,15.122722,49.273617,28.448002,26.397999,32.874
+Human LDHB,PDB 1I0Z chain A,PDB pocket_id 9; Colab zero-based Pocket 8,2,9,0.516126,6.323301,41.963547,37.221783,25.415,28.08,24.051003
+Human LDHC,PDB 7EPM chain A,PDB pocket_id 10; Colab zero-based Pocket 9,0,10,0.957949,-78.405464,43.688477,-1.455909,37.524002,40.284,28.720001
+Human LDHC,PDB 7EPM chain A,PDB pocket_id 5; Colab zero-based Pocket 4,1,5,0.775019,-62.455013,46.724342,-0.895846,31.353,29.888,24.865
+Human LDHC,PDB 7EPM chain A,PDB pocket_id 8; Colab zero-based Pocket 7,2,8,0.484692,-81.90393,40.014282,16.447939,29.580994,23.492998,24.814001

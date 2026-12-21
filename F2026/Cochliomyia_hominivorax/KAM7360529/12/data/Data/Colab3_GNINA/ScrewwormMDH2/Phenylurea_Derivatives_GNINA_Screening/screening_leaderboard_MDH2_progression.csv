@@ -1,0 +1,7 @@
+Compound Name,Best Affinity (kcal/mol),CNN Pose Score,CNN Affinity (pK),CNN VS Score,SMILES
+Final_target_derivative_(isopropyl-dichloro_tetrazole_diphenylurea),-8.02113,0.6316016316,5.6275877953,3.5543935299,CC(C)c1ccc(Cl)cc1NC(=O)Nc1cc(-c2nnn[nH]2)ccc1Cl
+Mono-chloro_diphenylurea,-5.96304,0.5954505801,4.1607370377,2.4775133133,O=C(Nc1ccccc1)Nc1ccccc1Cl
+"1,3-Diphenylurea",-5.93216,0.6766017675,3.8167648315,2.5824298859,O=C(Nc1ccccc1)Nc1ccccc1
+Tetrazole-substituted_chloro_diphenylurea,-5.87182,0.6307698488,4.6006484032,2.9019503593,O=C(Nc1ccccc1)Nc1cc(-c2nnn[nH]2)ccc1Cl
+Dichloro_tetrazole_diphenylurea,-5.37075,0.5449966788,5.2219853401,2.8459646702,O=C(Nc1ccc(Cl)cc1)Nc1cc(-c2nnn[nH]2)ccc1Cl
+Phenylurea_(starting_scaffold),-4.09412,0.7353010774,3.2340445518,2.3779964447,O=C(Nc1ccccc1)N

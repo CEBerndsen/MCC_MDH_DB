@@ -1,0 +1,5 @@
+name,smiles
+trifluoromethylbenzene_rank1,c1(ccc(cc1)N(C)CC)C(F)(F)F
+round2_rank1_hydroxyl,c1(ccc(c(c1)O)N(C)CC)C(F)(F)F
+round2_rank2_methoxy,c1(ccc(c(c1)OC)N(C)CC)C(F)(F)F
+round2_rank3_ethoxy,c1(ccc(c(c1)OCC)N(C)CC)C(F)(F)F

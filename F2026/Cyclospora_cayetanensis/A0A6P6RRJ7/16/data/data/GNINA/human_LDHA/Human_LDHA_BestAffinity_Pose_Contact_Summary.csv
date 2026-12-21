@@ -1,0 +1,3 @@
+Compound,Best-affinity SDF pose (1-based),GNINA affinity (kcal/mol),CNN pose score,Nearest protein heavy atom (A),"Nearby residues (up to 4A, nearest per residue)"
+Original phenylurea,3,-5.684,0.508,2.80,VAL269 chain A 2.80 A; SER183 chain C 3.08 A; ARG170 chain A 3.12 A; ASN163 chain A 3.25 A; PRO271 chain A 3.52 A; ASP257 chain A 3.57 A
+2-hydroxyphenylurea,9,-6.293,0.283,2.98,VAL269 chain A 2.98 A; ASP257 chain A 3.03 A; LEU182 chain C 3.45 A; ARG170 chain A 3.58 A; ARG268 chain A 3.80 A; LEU182 chain A 3.99 A

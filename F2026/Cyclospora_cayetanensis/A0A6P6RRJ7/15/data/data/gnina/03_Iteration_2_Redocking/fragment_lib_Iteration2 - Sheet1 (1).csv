@@ -1,0 +1,6 @@
+name,smiles,DeepFrag_score
+purine_DF2_rank1,[C@]1(O)(C(=O)Nc2c1cccc2)c1c(nc2-c(ncn2)[nH]1)C,0.641254
+purine_DF2_rank2,[C@]1(O)(C(=O)Nc2c1cccc2)c1c(nc2-c(ncn2)[nH]1)CC,0.51315
+purine_DF2_rank3,[C@]1(O)(C(=O)Nc2c1cccc2)c1c(nc2-c(ncn2)[nH]1)CO,0.497294
+purine_DF2_rank4,[C@]1(O)(C(=O)Nc2c1cccc2)c1c(nc2-c(ncn2)[nH]1)CN,0.482527
+purine_DF2_rank5,[C@]1(O)(C(=O)Nc2c1cccc2)c1c(nc2-c(ncn2)[nH]1)C=O,0.480142

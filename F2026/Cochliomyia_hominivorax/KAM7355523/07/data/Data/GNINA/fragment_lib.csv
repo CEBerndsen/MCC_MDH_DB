@@ -1,0 +1,24 @@
+name,smiles
+nicotinamide,NC(=O)c1cccnc1
+benzoic_acid,O=C(O)c1ccccc1
+indole,c1ccc2[nH]ccc2c1
+benzimidazole,c1ccc2[nH]cnc2c1
+benzenesulfonamide,NS(=O)(=O)c1ccccc1
+thiazole-4-carboxylate,O=C(O)c1cncs1
+oxamate,NC(=O)C(=O)O
+tetrazole,c1nnn[nH]1
+methylphosphonate,CP(=O)(O)O
+purine,c1cnc2[nH]cnc2n1
+quinoline,c1ccc2ncccc2c1
+benzofuran,c1ccc2occc2c1
+pyridone,O=c1[nH]cccc1
+phenylurea,NC(=O)Nc1ccccc1
+picolinate,O=C(O)c1ccccn1
+triazole,c1cn[nH]n1
+isoxazole,c1conc1
+iodobenzene,Ic1ccccc1
+trifluoromethylbenzene,FC(F)(F)c1ccccc1
+Test 1,c1(ccc2ncccc2c1)OC
+Test 2,c1(ccc2nc(ccc2c1)NC)OC
+Test 3,c1(ccc2nc(ccc2c1)NC)OCC1=C2C(=NC=C1)CN(C2=O)C
+Test 4,c1(cc(c2nc(ccc2c1)NC)C1=CN(C)C(=O)C2=C1C=CN2)OCc1c2c(ncc1)CN(C2=O)C

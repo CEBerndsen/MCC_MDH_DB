@@ -1,0 +1,5 @@
+name,smiles
+phe 2,COC(=O)COC(=N)Nc1ccccc1
+phe 1,N=C(Nc1ccccc1)OCC(=O)O
+phe 3,C(=[NH+]C1=CC=C(C=C1)C)(Nc1ccccc1)OCC(=O)OC
+phenylurea,NC(=O)Nc1ccccc1

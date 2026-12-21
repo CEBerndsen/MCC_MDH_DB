@@ -1,0 +1,7 @@
+name,smiles
+fused28,C1=CC2=C(C=CC(=N2)N)C(=C1)O
+fused29,COC1=CC=CC2=C1C=CC(=N2)N
+fused24,c1ccc2nc(ccc2c1)NC
+fused8,C1=CC(=C2N=CC=C2C1)C(=O)NCCO
+indole,c1ccc2[nH]ccc2c1
+quinoline,c1ccc2ncccc2c1

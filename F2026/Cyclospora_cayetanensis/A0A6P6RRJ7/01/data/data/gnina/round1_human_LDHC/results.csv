@@ -1,0 +1,9 @@
+rank,name,smiles,affinity_kcal_mol,CNNscore,CNNaffinity,CNN_VS,best_CNNaffinity_any_pose,best_CNNscore_any_pose,n_poses,seconds,pose_file
+1,benzimidazole_a8_f2,O=C(O)c1cccc2[nH]cnc12,-6.00647,0.8129948974,3.6855638027,2.9963445663,3.6855638027,0.8129948974,9,21.4,results/round1_human_LDHC/poses/benzimidazole_a8_f2_docked.sdf
+2,benzimidazole_a1_f6,OCCOc1ccc2nc[nH]c2c1,-5.7236,0.7890091538,3.4352626801,2.7104537487,3.4463100433,0.7890091538,9,24.3,results/round1_human_LDHC/poses/benzimidazole_a1_f6_docked.sdf
+3,benzimidazole_a8_f8,CC(=O)Oc1cccc2[nH]cnc12,-5.71369,0.5637363791,3.23295331,1.8225333691,3.4392869473,0.5637363791,9,23.5,results/round1_human_LDHC/poses/benzimidazole_a8_f8_docked.sdf
+4,benzimidazole_a8_f6,CCOc1cccc2[nH]cnc12,-5.25101,0.7436566949,3.5030250549,2.6050479412,3.6953747272,0.7436566949,9,21.8,results/round1_human_LDHC/poses/benzimidazole_a8_f6_docked.sdf
+5,purine_a0_f4,CCc1cnc2[nH]cnc2n1,-4.93602,0.6722158194,3.1609561443,2.1248447895,3.2467868328,0.6722158194,9,20.4,results/round1_human_LDHC/poses/purine_a0_f4_docked.sdf
+6,purine_a0_f5,NCc1cnc2[nH]cnc2n1,-4.89232,0.5782071352,3.2330553532,1.8693757057,3.2330553532,0.5782071352,9,21.1,results/round1_human_LDHC/poses/purine_a0_f5_docked.sdf
+7,purine_a0_f8,C=Cc1cnc2[nH]cnc2n1,-4.61511,0.6035321951,3.2322046757,1.9507396221,3.2999808788,0.6035321951,9,19.7,results/round1_human_LDHC/poses/purine_a0_f8_docked.sdf
+8,purine_a0_f7,Oc1cnc2[nH]cnc2n1,-4.52371,0.7193205357,3.7601547241,2.7047564983,3.7642800808,0.7193205357,9,19.4,results/round1_human_LDHC/poses/purine_a0_f7_docked.sdf

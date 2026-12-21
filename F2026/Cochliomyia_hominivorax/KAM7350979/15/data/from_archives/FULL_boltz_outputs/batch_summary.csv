@@ -1,0 +1,8 @@
+job_name,status,confidence_score,complex_plddt,ptm,iptm,ligand_iptm,protein_iptm,affinity_pred_value,affinity_probability_binary,reason
+FlyMDH1,ok,0.9025476574897766,0.9192997217178345,0.9701547622680664,0.8355394005775452,0.8355394005775452,0.0,,,
+HumMDH1,ok,0.9110469818115234,0.9238332509994507,0.9646887183189392,0.8599018454551697,0.8599018454551697,0.0,,,
+HumMDH2,ok,0.9306467175483704,0.9240692853927612,0.9414610862731934,0.9569565653800964,0.9569565653800964,0.0,,,
+nan,skipped,,,,,,,,,Job 'nan' has no sequences defined.
+nan,skipped,,,,,,,,,Job 'nan' has no sequences defined.
+nan,skipped,,,,,,,,,Job 'nan' has no sequences defined.
+nan,skipped,,,,,,,,,Job 'nan' has no sequences defined.

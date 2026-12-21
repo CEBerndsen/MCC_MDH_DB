@@ -1,0 +1,5 @@
+target,confidence_score,affinity_pred_value_log10_IC50_uM
+Ccay_LDH,0.8904,0.9838844538
+human_LDHA,0.9395,1.7938830853
+human_LDHB,0.9160,1.6188315153
+human_LDHC,0.9417,1.7252200842
